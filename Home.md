@@ -10,3 +10,9 @@ The README file included in the repository along with the information you get wh
 This is the Home page of the wiki. It indexes other pages in this wiki. See the menu below.
 
 ### Menu
+
+1. About `reveal-init`
+2. Getting started
+3. Advanced usage
+4. Tricks
+5. License & Supporting the Public Domain
