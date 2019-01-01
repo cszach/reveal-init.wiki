@@ -1,5 +1,5 @@
 Welcome!
---------
+========
 
 Glad that you are here. If you still don't get what `reveal-init` is about or
 you are not sure how to use it, then you have come to the right place. This
@@ -8,7 +8,8 @@ understandable language.
 
 But first, let's get to know what `reveal-init` is. It's not a big thing.
 
-### What is `reveal-init`?
+What is `reveal-init`?
+----------------------
 
 `reveal-init` is essentially a small program that you can run to start a new
 Reveal.js presentation project.
@@ -67,7 +68,8 @@ life just a bit easier.
 With all of that being said, let's begin learning how to get `reveal-init`
 running on your computer.
 
-### Setup
+Setup
+-----
 
 `reveal-init` has the following properties:
 1. It is a Shell script
@@ -80,7 +82,7 @@ properties:
 2. Clone the Reveal.js repository
 3. Set the `$REVEAL_PATH` environment variable
 
-#### Getting a Shell installed
+### Getting a Shell installed
 
 `reveal-init` is a Shell script. Just like other computer programs, a Shell
 script contains would-be computer instructions. The instructions inside a
