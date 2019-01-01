@@ -1,4 +1,4 @@
-Welcome to the reveal-init wiki!
+Welcome to the `reveal-init` wiki!
 ---
 
 `reveal-init` is a small yet helpful command line program written in Shell that helps you start a new Reveal.js presentation project. The motivation for using it is pretty clear: To get the same work done in a less amount of time i.e. to be more productive.
