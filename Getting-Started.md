@@ -6,7 +6,20 @@ you are not sure how to use it, then you have come to the right place. This
 page will guide you through `reveal-init`'s most common usages in an
 understandable language.
 
-But first, let's get to know what `reveal-init` is. It's not a big thing.
+Table of Content
+----------------
+
+1. [What is `reveal-init`?](#what-is-reveal-init)
+2. [Setup](#setup)
+    1. [Getting a Shell installed][setup-1]
+    2. [Clone the Reveal.js repository][setup-2]
+    3. [Set the `$REVEAL_PATH` environment variable][setup-3]
+
+<!-- Duplicated links -->
+
+[setup-1]: #getting-a-shell-installed
+[setup-2]: #clone-the-revealjs-repository
+[setup-3]: #set-the-reveal_path-environment-variable
 
 What is `reveal-init`?
 ----------------------
@@ -78,9 +91,9 @@ Setup
 
 The setup process is divided into 3 parts which corresponds to those
 properties:
-1. [Getting a Shell installed](#getting-a-shell-installed)
-2. Clone the Reveal.js repository
-3. Set the `$REVEAL_PATH` environment variable
+1. [Getting a Shell installed][setup-1]
+2. [Clone the Reveal.js repository][setup-2]
+3. [Set the `$REVEAL_PATH` environment variable][setup-3]
 
 ### Getting a Shell installed
 
