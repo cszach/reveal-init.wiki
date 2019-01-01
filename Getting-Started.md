@@ -132,8 +132,8 @@ This is where `reveal-init` will copy files from.
 
 There are 2 ways to achieve this:
 
-1. The GUI way i.e. clicking (for both geeks and the non-techie)
-2. The CLI way i.e. typing (for geeks and CLI lovers only)
+1. [The GUI way](#the-gui-way) i.e. clicking (for both geeks and the non-techie)
+2. [The CLI way](#the-cli-way) i.e. typing (for geeks and CLI lovers only)
 
 #### The GUI way
 
@@ -161,7 +161,7 @@ appropriate for it (it's not a good computing practice to leave files in the
 #### The CLI way
 
 1. Using `cd`, move to a directory where you want to place the Reveal.js
-repository
+repository clone
 2. Clone the Reveal.js repository with
 
 ```shell
