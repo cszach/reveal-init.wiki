@@ -66,3 +66,46 @@ life just a bit easier.
 
 With all of that being said, let's begin learning how to get `reveal-init`
 running on your computer.
+
+### Setup
+
+`reveal-init` has the following properties:
+1. It is a Shell script
+2. It copies files from an existing clone of the Reveal.js project files
+3. It relies on an environment variable called `$REVEAL_PATH`
+
+The setup process is divided into 3 parts which corresponds to those
+properties:
+1. Getting a Shell installed
+2. Clone the Reveal.js repository
+3. Set the `$REVEAL_PATH` environment variable
+
+#### Getting a Shell installed
+
+`reveal-init` is a Shell script. Just like other computer programs, a Shell
+script contains would-be computer instructions. The instructions inside a
+Shell script aren't directly read by the computer's CPU; instead, a program
+called a "Shell" reads the instructions inside the script and gives the CPU
+corresponding instructions in a language that the CPU understands.
+
+What does that mean? That means you must have a "Shell" installed on your
+computer before using `reveal-init`. Some commonly-used Shell programs are:
+
+- **`sh`**: The original & standardized Shell
+- **`bash`**: A better `sh`
+- **`zsh`**: A supposedly better `bash`
+
+Different Shell programs interpret instructions in different ways. Because
+`sh` is standardized, it was chosen to be the language that `reveal-init`
+would be written in. That means `reveal-init` will definitely work with `sh`.
+In addition, it also appears to work with `bash`. Other Shell programs remain
+untested with `reveal-init`.
+
+Shell programs are intended for UNIX & UNIX-like operating systems. That
+means of the three major operating system families being used today, macOS
+and Linux have the bet of running `reveal-init`, because at least 1 Shell  
+program (usually `sh` or `bash`) is already installed on any computer
+running those operating systems. Windows users, however, have to install a
+third-party tool in order to use `reveal-init`, while waiting for a, I don't
+know, PowerShell port of `reveal-init`? Windows users, please consult the
+Web on what to install in order to be able to run a Shell script.
