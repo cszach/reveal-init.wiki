@@ -11,8 +11,8 @@ This is the Home page of the wiki. It indexes other pages in this wiki. See the 
 
 ### Menu
 
-1. About `reveal-init`
-2. Getting started
-3. Advanced usage
-4. Tricks
-5. License & Supporting the Public Domain
+1. Getting started
+2. Advanced usage
+3. Tricks
+4. For Windows users
+4. License & Supporting the Public Domain
