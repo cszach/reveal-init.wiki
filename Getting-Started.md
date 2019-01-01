@@ -20,6 +20,7 @@ Table of Content
 [setup-1]: #getting-a-shell-installed
 [setup-2]: #clone-the-revealjs-repository
 [setup-3]: #set-the-reveal_path-environment-variable
+[revealjs-repo]: https://github.com/hakimel/reveal.js
 
 What is `reveal-init`?
 ----------------------
@@ -28,11 +29,10 @@ What is `reveal-init`?
 Reveal.js presentation project.
 
 If you don't know what Reveal.js is, you should probably [check it out
-first](https://github.com/hakimel/reveal.js). It's an awesome framework that
-you can use to build a presentation using Web technologies, such as HTML, CSS,
-JavaScript,...all the things possible on the Web. Reveal.js is beloved by
-thousands of people and I ([@NOVAglow](https://github.com/NOVAglow)) am one of
-them.
+first][revealjs-repo]. It's an awesome framework that you can use to build a
+presentation using Web technologies, such as HTML, CSS, JavaScript,...all the
+things possible on the Web. Reveal.js is beloved by thousands of people and I
+([@NOVAglow](https://github.com/NOVAglow)) am one of them.
 
 Some of the presentations made using Reveal.js are:
 - [Introduction to Reveal.js](https://revealjs.com)
@@ -126,5 +126,46 @@ know, PowerShell port of `reveal-init`? Windows users, please consult the
 Web on what to install in order to be able to run a Shell script.
 
 ### Clone the Reveal.js repository
+
+You need to get a copy of the Reveal.js project repository on your computer.
+This is where `reveal-init` will copy files from.
+
+There are 2 ways to achieve this:
+
+1. The GUI way i.e. clicking (for both geeks and the non-techie)
+2. The CLI way i.e. typing (for geeks and CLI lovers only)
+
+#### The GUI way
+
+[latest-rr]: https://github.com/hakimel/reveal.js/releases/tag/3.7.0
+
+1. Visit [this page][latest-rr]
+2. Click on "Source code (zip)" to download the ZIP archive of the latest
+Reveal.js project repository
+
+![](img/download_latest_zip.png)
+
+3. Using whatever file browser you normally use, go to the location where files
+you download from the Internet are located (usually the `Downloads` folder)
+4. Extract the ZIP file (this is a common task that even non-techie can perform)
+
+![](img/extract_zip.png)
+
+5. _(optional)_ Move the folder to another location, wherever you think is
+appropriate for it (it's not a good computing practice to leave files in the
+`Downloads` folder)
+6. _(optional)_ Rename the extracted folder to `reveal.js`
+
+![](img/rename_zip.png)
+
+#### The CLI way
+
+1. Using `cd`, move to a directory where you want to place the Reveal.js
+repository
+2. Clone the Reveal.js repository with
+
+```shell
+git clone https://github.com/hakimel/reveal.js
+```
 
 ### Set the `$REVEAL_PATH` environment variable
