@@ -11,7 +11,7 @@ This is the Home page of the wiki. It indexes other pages in this wiki. See the 
 
 ### Menu
 
-1. Getting started
+1. [Getting Started](Getting-Started)
 2. Advanced usage
 3. Tricks
 4. For Windows users
