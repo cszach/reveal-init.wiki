@@ -13,6 +13,8 @@ Table of Content
 2. [Setup](#setup)
     1. [Getting a Shell installed][setup-1]
     2. [Clone the Reveal.js repository][setup-2]
+        - [The GUI way](#the-gui-way)
+        - [The CLI way](#the-cli-way)
     3. [Set the `$REVEAL_PATH` environment variable][setup-3]
 
 <!-- Duplicated links -->
