@@ -78,7 +78,7 @@ Setup
 
 The setup process is divided into 3 parts which corresponds to those
 properties:
-1. Getting a Shell installed
+1. [Getting a Shell installed](#getting-a-shell-installed)
 2. Clone the Reveal.js repository
 3. Set the `$REVEAL_PATH` environment variable
 
@@ -111,3 +111,7 @@ running those operating systems. Windows users, however, have to install a
 third-party tool in order to use `reveal-init`, while waiting for a, I don't
 know, PowerShell port of `reveal-init`? Windows users, please consult the
 Web on what to install in order to be able to run a Shell script.
+
+### Clone the Reveal.js repository
+
+### Set the `$REVEAL_PATH` environment variable
