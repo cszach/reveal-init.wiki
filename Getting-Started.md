@@ -5,6 +5,10 @@ you are not sure how to use it, then you have come to the right place. This
 page will guide you through `reveal-init`'s most common usages in an
 understandable language.
 
+This page focuses on explaining how to use `reveal-init` on UNIX-like operating
+systems. If you are using Windows, kindly consult
+[this wiki page](For-Windows-users) instead.
+
 Table of Content
 ----------------
 
@@ -138,8 +142,8 @@ This is where `reveal-init` will copy files from.
 
 There are 2 ways to achieve this:
 
-1. [The GUI way](#the-gui-way) i.e. clicking (for both geeks and the non-techie)
-2. [The CLI way](#the-cli-way) i.e. typing (for geeks and CLI lovers only)
+1. [The GUI way](#the-gui-way) i.e. clicking
+2. [The CLI way](#the-cli-way) i.e. typing (for CLI lovers :wink:)
 
 #### The GUI way
 
@@ -175,3 +179,31 @@ git clone https://github.com/hakimel/reveal.js
 ```
 
 ### Set the `$REVEAL_PATH` environment variable
+
+So you've got a clone of the Reveal.js repository on your computer. Great! This
+is where `reveal-init` will extract files from. But `reveal-init` has to know
+where you've placed that clone. `reveal-init` cannot tell that by itself, nor
+it has the time to find the clone. This Shell script has to refer to an
+environment variable called "`$REVEAL_PATH`".
+
+To set a value for $REVEAL_PATH (on UNIX-like operating systems):
+
+1. Open `~/.profile` (or create it if you haven't had it yet) using a text
+editor of your choice
+2. In a new line of Shell script, use `export` to set a value for
+`$REVEAL_PATH`. The value for `$REVEAL_PATH` should be the path to the Reveal.js
+repository clone on your computer. For example, mine is:
+
+```shell
+export REVEAL_PATH="$HOME/Projects/Forks/reveal.js"
+```
+
+3. Save the change and close your text editor
+4. Apply the change by running
+
+```shell
+source ~/.profile
+```
+
+You've finished the setup process! :tada: :tada: :tada:  
+Now you can start using `reveal-init`.
