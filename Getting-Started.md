@@ -100,8 +100,8 @@ properties:
 
 ### Getting a Shell installed
 
-> **TL;DR** `reveal-init` is written in `sh` & it appears to work with `sh` and
-`bash`, so make sure either `sh` or `bash` installed.
+> **TL;DR**: `reveal-init` is written in `sh` & it appears to work with `sh` and
+`bash`, so make sure either `sh` or `bash` is installed on your computer.
 
 `reveal-init` is a Shell script. Just like other computer programs, a Shell
 script contains would-be computer instructions. The instructions inside a
