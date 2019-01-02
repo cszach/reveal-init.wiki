@@ -14,5 +14,5 @@ This is the Home page of the wiki. It indexes other pages in this wiki. See the 
 1. [Getting Started](Getting-Started)
 2. Advanced usage
 3. Tricks
-4. For Windows users
+4. [For Windows users](For-Windows-users)
 4. License & Supporting the Public Domain
