@@ -29,6 +29,8 @@ What is `reveal-init`?
 `reveal-init` is essentially a small program that you can run to start a new
 Reveal.js presentation project.
 
+> If you've already known what Reveal.js is, [skip](#skip-1).
+
 If you don't know what Reveal.js is, you should probably [check it out
 first][revealjs-repo]. It's an awesome framework that you can use to build a
 presentation using Web technologies, such as HTML, CSS, JavaScript,...all the
@@ -50,11 +52,11 @@ Reveal.js, you first clone the Reveal.js project (which results in a folder
 containing the project's files on your computer), and modify the files (such
 as `index.html` in order to make your own presentation slides content).
 
-However, the Reveal.js project folder contains a lot of files that you might
-not want to include in your own presentation project. Such files are, either
-for testing purposes, or for developers contributing to the Reveal.js
-project. Those unwanted files are bower.json, package.json, CONTRIBUTING.md,
-the ones in the `test` folder,...just to name a few.
+<a name="skip-1">However</a>, the Reveal.js project folder contains a lot of
+files that you might not want to include in your own presentation project. Such
+files are, either for testing purposes, or for developers contributing to the
+Reveal.js project. Those unwanted files are bower.json, package.json,
+CONTRIBUTING.md, the ones in the `test` folder,...just to name a few.
 
 As someone who just wants a presentation, you might find it a burden to delete
 those unnecessary files. Of course, you might leave them alone, but that would
@@ -97,6 +99,9 @@ properties:
 3. [Set the `$REVEAL_PATH` environment variable][setup-3]
 
 ### Getting a Shell installed
+
+> **TL;DR** `reveal-init` is written in `sh` & it appears to work with `sh` and
+`bash`, so make sure either `sh` or `bash` installed.
 
 `reveal-init` is a Shell script. Just like other computer programs, a Shell
 script contains would-be computer instructions. The instructions inside a
