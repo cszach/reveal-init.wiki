@@ -1,5 +1,4 @@
-Welcome!
-========
+<h1 align="center">Welcome!</h1>
 
 Glad that you are here. If you still don't get what `reveal-init` is about or
 you are not sure how to use it, then you have come to the right place. This
