@@ -19,6 +19,7 @@ Table of Content
         - [The GUI way](#the-gui-way)
         - [The CLI way](#the-cli-way)
     3. [Set the `REVEAL_PATH` environment variable][setup-3]
+3. [Using `reveal-init`: The first steps](#using-reveal-init-the-first-steps)
 
 <!-- Duplicated links -->
 
