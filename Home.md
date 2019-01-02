@@ -1,5 +1,4 @@
-Welcome to the `reveal-init` wiki!
----
+<h1 align="center">Welcome to the `reveal-init` wiki!</h1>
 
 `reveal-init` is a small yet helpful command line program written in Shell that helps you start a new Reveal.js presentation project. The motivation for using it is pretty clear: To get the same work done in a less amount of time i.e. to be more productive.
 
@@ -9,7 +8,8 @@ The README file included in the repository along with the information you get wh
 
 This is the Home page of the wiki. It indexes other pages in this wiki. See the menu below.
 
-### Menu
+Menu
+----
 
 1. [Getting Started](Getting-Started)
 2. Advanced usage
