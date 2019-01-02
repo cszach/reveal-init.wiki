@@ -94,7 +94,7 @@ Setup
 `reveal-init` has the following properties:
 1. It is a Shell script
 2. It copies files from an existing clone of the Reveal.js project files
-3. It relies on an environment variable called `$REVEAL_PATH`
+3. It relies on an environment variable called "`REVEAL_PATH`"
 
 The setup process is divided into 3 parts which corresponds to those
 properties:
