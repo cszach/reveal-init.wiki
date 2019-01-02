@@ -207,3 +207,6 @@ source ~/.profile
 
 You've finished the setup process! :tada: :tada: :tada:  
 Now you can start using `reveal-init`.
+
+Using `reveal-init`: The first steps
+------------------------------------
