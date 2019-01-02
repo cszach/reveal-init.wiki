@@ -186,7 +186,7 @@ where you've placed that clone. `reveal-init` cannot tell that by itself, nor
 it has the time to find the clone. This Shell script has to refer to an
 environment variable called "`REVEAL_PATH`".
 
-To set a value for REVEAL_PATH (on UNIX-like operating systems):
+To set a value for `REVEAL_PATH` (on UNIX-like operating systems):
 
 1. Open `~/.profile` (or create it if you haven't had it yet) using a text
 editor of your choice
