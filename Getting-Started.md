@@ -18,7 +18,7 @@ Table of Content
     2. [Clone the Reveal.js repository][setup-2]
         - [The GUI way](#the-gui-way)
         - [The CLI way](#the-cli-way)
-    3. [Set the `$REVEAL_PATH` environment variable][setup-3]
+    3. [Set the `REVEAL_PATH` environment variable][setup-3]
 
 <!-- Duplicated links -->
 
@@ -100,7 +100,7 @@ The setup process is divided into 3 parts which corresponds to those
 properties:
 1. [Getting a Shell installed][setup-1]
 2. [Clone the Reveal.js repository][setup-2]
-3. [Set the `$REVEAL_PATH` environment variable][setup-3]
+3. [Set the `REVEAL_PATH` environment variable][setup-3]
 
 ### Getting a Shell installed
 
@@ -178,21 +178,21 @@ repository clone
 git clone https://github.com/hakimel/reveal.js
 ```
 
-### Set the `$REVEAL_PATH` environment variable
+### Set the `REVEAL_PATH` environment variable
 
 So you've got a clone of the Reveal.js repository on your computer. Great! This
 is where `reveal-init` will extract files from. But `reveal-init` has to know
 where you've placed that clone. `reveal-init` cannot tell that by itself, nor
 it has the time to find the clone. This Shell script has to refer to an
-environment variable called "`$REVEAL_PATH`".
+environment variable called "`REVEAL_PATH`".
 
-To set a value for $REVEAL_PATH (on UNIX-like operating systems):
+To set a value for REVEAL_PATH (on UNIX-like operating systems):
 
 1. Open `~/.profile` (or create it if you haven't had it yet) using a text
 editor of your choice
-2. In a new line of Shell script, use `export` to set a value for
-`$REVEAL_PATH`. The value for `$REVEAL_PATH` should be the path to the Reveal.js
-repository clone on your computer. For example, mine is:
+2. In a new line of Shell script, use `export` to set a value for `REVEAL_PATH`.
+The value for `REVEAL_PATH` should be the path to the Reveal.js repository clone
+on your computer. For example, mine is:
 
 ```shell
 export REVEAL_PATH="$HOME/Projects/Forks/reveal.js"
