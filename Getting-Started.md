@@ -119,7 +119,7 @@ untested with `reveal-init`.
 
 Shell programs are intended for UNIX & UNIX-like operating systems. That
 means of the three major operating system families being used today, macOS
-and Linux have the bet of running `reveal-init`, because at least 1 Shell  
+and Linux have the bet of running `reveal-init`, because at least 1 Shell
 program (usually `sh` or `bash`) is already installed on any computer
 running those operating systems. Windows users, however, have to install a
 third-party tool in order to use `reveal-init`, while waiting for a, I don't
