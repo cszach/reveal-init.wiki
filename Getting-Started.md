@@ -88,6 +88,9 @@ life just a bit easier.
 With all of that being said, let's begin learning how to get `reveal-init`
 running on your computer.
 
+Downloading `reveal-init`
+-------------------------
+
 Setup
 -----
 
@@ -210,3 +213,46 @@ Now you can start using `reveal-init`.
 
 Using `reveal-init`: The first steps
 ------------------------------------
+
+This section is a step-by-step tutorial on how to use `reveal-init`. All basic
+options and usages will be introduced.
+
+### Creating a bare-bone slide deck
+
+If you are running `reveal-init` to create a new presentation project, you must
+let `reveal-init` know the name of the project directory. You do that by
+specifying the name of the directory as the _**last**_ command line argument.
+
+Let's practice by doing. Enter a command line environment (e.g. terminal) and
+do the following:
+
+1. Using `mkdir`, create a new directory in your home directory. For the sake of
+this tutorial, let's name the directory "Slides". We will use this directory
+throughout the tutorial.
+
+```shell
+mkdir ~/Slides
+```
+
+2. Move to the new directory using `cd`:
+
+```shell
+cd ~/Slides
+```
+
+3. Create a new Reveal.js presentation project using `reveal-init`. Let's name
+the project directory "barebone". You achieve that by running the following
+command:
+
+```shell
+reveal-init barebone
+```
+
+Assuming you've configured everything correctly, you should see the following
+messages printed by `reveal-init`:
+
+```
+Checking $REVEAL_PATH...
+Done checking.
+Generated a new slide deck at barebone.
+```
