@@ -13,13 +13,14 @@ Table of Content
 ----------------
 
 1. [What is `reveal-init`?](#what-is-reveal-init)
-2. [Setup](#setup)
+2. [Downloading `reveal-init`](#downloading-reveal-init)
+3. [Setup](#setup)
     1. [Getting a Shell installed][setup-1]
     2. [Clone the Reveal.js repository][setup-2]
         - [The GUI way](#the-gui-way)
         - [The CLI way](#the-cli-way)
     3. [Set the `REVEAL_PATH` environment variable][setup-3]
-3. [Using `reveal-init`: The first steps](#using-reveal-init-the-first-steps)
+4. [Using `reveal-init`: The first steps](#using-reveal-init-the-first-steps)
 
 <!-- Duplicated links -->
 
@@ -92,6 +93,14 @@ running on your computer.
 Downloading `reveal-init`
 -------------------------
 
+[reveal-init-latest]: https://github.com/NOVAglow/reveal-init/releases/latest
+
+1. Visit [this page][reveal-init-latest]
+2. Click on "reveal-init" to download the `reveal-init` Shell script
+3. If the download went okay, the `reveal-init` executable Shell script should
+be now on your computer. Move it to `/usr/bin` (or `/usr/local/bin`, or
+whatever directory in `$PATH` that you find appropriate)
+
 Setup
 -----
 
@@ -151,9 +160,9 @@ There are 2 ways to achieve this:
 
 #### The GUI way
 
-[latest-rr]: https://github.com/hakimel/reveal.js/releases/tag/3.7.0
+[revealjs-latest]: https://github.com/hakimel/reveal.js/releases/latest
 
-1. Visit [this page][latest-rr]
+1. Visit [this page][revealjs-latest]
 2. Click on "Source code (zip)" to download the ZIP archive of the latest
 Reveal.js project repository
 
