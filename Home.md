@@ -14,5 +14,6 @@ Menu
 1. [Getting Started](Getting-Started)
 2. Advanced usage
 3. Tricks
-4. [For Windows users](For-Windows-users)
-4. License & Supporting the Public Domain
+4. Diagnosing error & warning messages
+5. [For Windows users](For-Windows-users)
+6. License & Supporting the Public Domain
