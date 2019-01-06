@@ -319,3 +319,36 @@ choice, this is (hopefully) what you will see:
 
 That's the background you get when you use the League theme. Still, our slide
 deck is visually pretty much empty, so let's add a header to it.
+
+### Adding the biggest header
+
+Normally, the first slide in a slide deck contains a big header that suggests
+the topic you are going to talk about. For example, if a presenter starts off
+the slide deck with a slide that looks like this
+
+![](https://raw.githubusercontent.com/NOVAglow/reveal-init/master/img/03.png)
+
+...then the audiences know that the presenter is going to talk about using Serif
+fonts in websites. To achieve a big header like that in the first slide, use the
+`--header` option. The argument that comes after `--header` must be the text
+content of the header. This is an example:
+
+```shell
+reveal-init -f league --header "Living in Industry 4.0" industry_4
+```
+
+As you can see, there are 5 arguments passed to `reveal-init`:
+1. "`-f`": Option
+2. "`league`": Input to option `-f`
+3. "`--header`": Option
+4. "`"Living in Industry 4.0"`": Input to option `--header`
+5. "`industry_4`": Last argument, which is the desired name for the project
+directory
+
+Here, we again set League as the theme. We also set "Living in Industry 4.0" as
+the big header that normally appears in the first slide. Go ahead and run the
+above example in your command line environment.
+
+If you view the new slide deck in your web browser, this is what you'll see:
+
+![](img/getting_started/industry_4-webview.png)
