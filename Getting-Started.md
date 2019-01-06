@@ -96,7 +96,11 @@ Downloading `reveal-init`
 [reveal-init-latest]: https://github.com/NOVAglow/reveal-init/releases/latest
 
 1. Visit [this page][reveal-init-latest]
-2. Click on "reveal-init" to download the `reveal-init` Shell script
+2. Click on "reveal-init" (under the "Assets" tab) to download the
+`reveal-init` Shell script (as shown in the image below)
+
+![](img/getting_started/download_reveal-init.png)
+
 3. If the download went okay, the `reveal-init` executable Shell script should
 be now on your computer. Move it to `/usr/bin` (or `/usr/local/bin`, or
 whatever directory in `$PATH` that you find appropriate)
@@ -166,20 +170,20 @@ There are 2 ways to achieve this:
 2. Click on "Source code (zip)" to download the ZIP archive of the latest
 Reveal.js project repository
 
-![](img/download_latest_zip.png)
+![](img/getting_started/download_revealjs.png)
 
 3. Using whatever file browser you normally use, go to the location where files
 you download from the Internet are located (usually the `Downloads` folder)
 4. Extract the ZIP file (this is a common task that even non-techie can perform)
 
-![](img/extract_zip.png)
+![](img/getting_started/extract_zip.png)
 
 5. _(optional)_ Move the folder to another location, wherever you think is
 appropriate for it (it's not a good computing practice to leave files in the
 `Downloads` folder)
 6. _(optional)_ Rename the extracted folder to `reveal.js`
 
-![](img/rename_zip.png)
+![](img/getting_started/rename_zip.png)
 
 #### The CLI way
 
