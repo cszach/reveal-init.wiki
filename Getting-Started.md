@@ -270,3 +270,52 @@ Checking $REVEAL_PATH...
 Done checking.
 Generated a new slide deck at barebone.
 ```
+
+If you instead see error messages (the ones that start with "ERROR" in color
+red), you may need to consult [this wiki page](Diagnosing-errors-&-warnings) to
+fix the problem.
+
+Otherwise, you've got `reveal-init` running successfully! You can view the
+generated presentation using your web browser. Open
+`~/Slides/barebone/index.html` using your web browser. If your computer is
+configured to open HTML files using a web browser (perhaps your favorite one),
+you can use the following command:
+
+```shell
+xdg-open ~/Slides/barebone/index.html
+```
+
+You should see this in your browser:
+
+![](img/getting_started/barebone-webview.png)
+
+Indeed, you see nothing. This is a bare-bone slide deck with nothing in it. In
+order to get something more visually appealing, we need to know 2
+`reveal-init` command line options that can achieve this:
+
+- `-f` which sets a theme for your Reveal.js slide deck
+- `--header` which creates a slide and places a header in it
+
+### Setting a theme for your slide deck
+
+`reveal-init` has the ability to copy a designated theme's stylesheet file and
+link `index.html` to that file. To do that, use the `-f` command line option.
+The name of a theme must be specified. For example, if you want the League theme
+(that is packed within the original Reveal.js repository), run:
+
+```shell
+reveal-init -f league deck-01
+```
+
+In the above line, "`league`" is the name of the theme we want. It goes after
+the argument "`-f`". Then we, again, specify the project directory name
+"`deck-01`" as the last argument.
+
+If everything is done correctly, the message "Generated a new slide deck at
+deck-01." should appear. View your new slide deck in a web browser of your
+choice, this is (hopefully) what you will see:
+
+![](img/getting_started/deck01-webview.png)
+
+That's the background you get when you use the League theme. Still, our slide
+deck is visually pretty much empty, so let's add a header to it.
