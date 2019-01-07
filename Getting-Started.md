@@ -395,4 +395,24 @@ reveal-init -f league --header "Living in Industry 4.0" --plugin zoom-js - indus
 Run the command, and make sure the Zoom.js plugin is working properly in your
 new slide deck.
 
+> :warning: **Warning**: `reveal-init` 1.0 cannot recognize Zoom.js's main
+JavaScript file, so the example won't work with `reveal-init` 1.0. Please use
+`reveal-init` 1.1 Alpha and up.
+
 ![](img/getting_started/zoomjs-preview.gif)
+
+Finally, let's check out an example of making a new Reveal.js slide deck with
+multiple plugins.
+
+1. First, delete the existing `industry_4` directory
+
+```
+rm -r ~/Slides/industry_4
+```
+
+2. Then recreate the "Living in Industry 4.0" slide deck, but now with 3
+plugins: `notes`, `notes-server`, and `zoom-js`
+
+```shell
+reveal-init -f league --header "Living in Industry 4.0" --plugin notes notes-server zoom-js - industry_4
+```
