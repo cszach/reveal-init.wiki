@@ -16,17 +16,21 @@ Table of Content
 2. [Downloading `reveal-init`](#downloading-reveal-init)
 3. [Setup](#setup)
     1. [Getting a Shell installed][setup-1]
-    2. [Clone the Reveal.js repository][setup-2]
+    2. [Cloning the Reveal.js repository][setup-2]
         - [The GUI way](#the-gui-way)
         - [The CLI way](#the-cli-way)
-    3. [Set the `REVEAL_PATH` environment variable][setup-3]
+    3. [Setting the `REVEAL_PATH` environment variable][setup-3]
 4. [Using `reveal-init`: The first steps](#using-reveal-init-the-first-steps)
+    1. [Creating a bare-bone slide deck](#creating-a-bare-bone-slide-deck)
+    2. [Setting a theme for your slide deck](#setting-a-theme-for-your-slide-deck)
+    3. [Adding the biggest header](#adding-the-biggest-header)
+    4. [Adding plugins](#adding-plugins)
 
 <!-- Duplicated links -->
 
 [setup-1]: #getting-a-shell-installed
-[setup-2]: #clone-the-revealjs-repository
-[setup-3]: #set-the-reveal_path-environment-variable
+[setup-2]: #cloning-the-revealjs-repository
+[setup-3]: #setting-the-reveal_path-environment-variable
 [revealjs-repo]: https://github.com/hakimel/reveal.js
 
 What is `reveal-init`?
@@ -152,7 +156,7 @@ third-party tool in order to use `reveal-init`, while waiting for a, I don't
 know, PowerShell port of `reveal-init`? Windows users, please consult the
 Web on what to install in order to be able to run a Shell script.
 
-### Clone the Reveal.js repository
+### Cloning the Reveal.js repository
 
 You need to get a copy of the Reveal.js project repository on your computer.
 This is where `reveal-init` will copy files from.
@@ -195,7 +199,7 @@ repository clone
 git clone https://github.com/hakimel/reveal.js
 ```
 
-### Set the `REVEAL_PATH` environment variable
+### Setting the `REVEAL_PATH` environment variable
 
 So you've got a clone of the Reveal.js repository on your computer. Great! This
 is where `reveal-init` will extract files from. But `reveal-init` has to know
@@ -310,6 +314,12 @@ reveal-init -f league deck-01
 In the above line, "`league`" is the name of the theme we want. It goes after
 the argument "`-f`". Then we, again, specify the project directory name
 "`deck-01`" as the last argument.
+
+> **Note**: Let's say the value you pass to `-f` is THEME. `reveal-init` will
+then copy the theme by copying its CSS file at
+`$REVEAL_PATH/css/theme/THEME.css`. Because the League theme's CSS file is named
+`league.css` in the Reveal.js repository, you must specify its name as
+"`league`" and not "`League`" or anything else.
 
 If everything is done correctly, the message "Generated a new slide deck at
 deck-01." should appear. View your new slide deck in a web browser of your
