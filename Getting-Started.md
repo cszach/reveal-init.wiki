@@ -315,11 +315,22 @@ In the above line, "`league`" is the name of the theme we want. It goes after
 the argument "`-f`". Then we, again, specify the project directory name
 "`deck-01`" as the last argument.
 
-> **Note**: Let's say the value you pass to `-f` is THEME. `reveal-init` will
-then copy the theme by copying its CSS file at
+- - -
+
+#### Side note
+
+Denote the value you pass to `-f` (that is, the argument that comes after `-f`)
+as THEME. `reveal-init` will then copy the theme by copying its CSS file at
 `$REVEAL_PATH/css/theme/THEME.css`. Because the League theme's CSS file is named
 `league.css` in the Reveal.js repository, you must specify its name as
-"`league`" and not "`League`" or anything else.
+"`league`" and **not** "`League`" or anything else. To see valid `-f` inputs,
+run:
+
+```shell
+find $REVEAL_PATH/css/theme -type f -name "*.css" -exec basename -s .css {} ';'
+```
+
+- - -
 
 If everything is done correctly, the message "Generated a new slide deck at
 deck-01." should appear. View your new slide deck in a web browser of your
@@ -381,6 +392,22 @@ Here's how to use the `--plugin` option:
 2. List the plugins you want to use by specify their names as arguments after
 the `--plugin` argument
 3. End the list with a dash ("`-`")
+
+- - -
+
+#### Side note
+
+Denote each argument in the list that comes after the `--plugin` argument as
+PLUGIN. `reveal-init` will then copy each plugin by copying its directory at
+`$REVEAL_PATH/plugin/PLUGIN`. Capitalization _DOES_ matter (e.g. "`coke`" and
+"`Coke`" are interpreted as 2 **_different_** plugins). To see valid inputs to
+give as plugins' names, run:
+
+```shell
+ls $REVEAL_PATH/plugin
+```
+
+- - -
 
 Let's re-create the "Living in Industry 4.0" slide deck we made in the prior
 subsection, but now with the Zoom.js plugin:
