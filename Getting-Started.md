@@ -352,3 +352,47 @@ above example in your command line environment.
 If you view the new slide deck in your web browser, this is what you'll see:
 
 ![](img/getting_started/industry_4-webview.png)
+
+### Adding plugins
+
+`reveal-init` was also given power to do the following:
+- Copy plugins' folders into the new slide deck's project folder; and
+- Link to the plugins' JavaScript files in `index.html`
+
+Reveal.js plugins make your slide deck even more awesome, and enhance the
+audience's experience with your talk. The Reveal.js repository comes with some
+plugins packed inside it: Highlight.js, Zoom.js, Multiplex,...just to name
+a few. So let's learn how to automatically add and link plugins with
+`reveal-init`. To do that, you use the `--plugin` option (or in version 1.1 and
+later, `--plugins` to avoid the cringe).
+
+Here's how to use the `--plugin` option:
+1. First, include `--plugin` as one of the arguments
+2. List the plugins you want to use by specify their names as arguments after
+the `--plugin` argument
+3. End the list with a dash ("`-`")
+
+Let's re-create the "Living in Industry 4.0" slide deck we made in the prior
+subsection, but now with the Zoom.js plugin:
+
+1. First, delete the existing `industry_4` directory
+
+```
+rm -r ~/Slides/industry_4
+```
+
+2. Use the same Shell command (in the prior subsection) but with 3 new
+arguments:
+    1. "`--plugin`": To start listing plugins you want to include
+    2. "`zoom.js`": The (only) plugin you want to include (for the sake of this
+        tutorial)
+    3. "`-`": To end the list
+
+```shell
+reveal-init -f league --header "Living in Industry 4.0" --plugin zoom-js - industry_4
+```
+
+Run the command, and make sure the Zoom.js plugin is working properly in your
+new slide deck.
+
+![](img/getting_started/zoomjs-preview.gif)
