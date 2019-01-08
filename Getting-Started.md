@@ -26,6 +26,7 @@ Table of Content
     3. [Adding the biggest header](#adding-the-biggest-header)
     4. [Adding plugins](#adding-plugins)
 5. [Conclusion](#conclusion)
+6. [What's next?](#whats-next)
 
 <!-- Duplicated links -->
 
@@ -473,4 +474,4 @@ What's next?
 - Learn some [tricks](Tricks) to be even more productive in the terminal
 - `reveal-init` is in the Public Domain. Learn how to be more ethical as a
 software developer by reading
-[License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
+[_License & Supporting the Public Domain_](License-&-Supporting-the-Public-Domain)
