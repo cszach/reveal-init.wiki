@@ -25,6 +25,7 @@ Table of Content
     2. [Setting a theme for your slide deck](#setting-a-theme-for-your-slide-deck)
     3. [Adding the biggest header](#adding-the-biggest-header)
     4. [Adding plugins](#adding-plugins)
+5. [Conclusion](#conclusion)
 
 <!-- Duplicated links -->
 
@@ -453,3 +454,23 @@ plugins: `notes`, `notes-server`, and `zoom-js`
 ```shell
 reveal-init -f league --header "Living in Industry 4.0" --plugin notes notes-server zoom-js - industry_4
 ```
+
+Conclusion
+----------
+
+And there you have it. Now that you know how to use `reveal-init`, don't be
+afraid to use it the next time you need to make a Reveal.js slide deck. If you
+have something to suggest, or a relevant story to share, please do. I would love
+to hear voices from fellow Reveal.js slide decks makers like you.
+
+What's next?
+------------
+
+- Explore the full potential of `reveal-init` by knowing the
+[Advanced usage](Advanced-usage)
+- Seeing errors? Know how to solve them by reading
+[_Diagnosing errors & warnings_](Diagnosing-errors-&-warnings)
+- Learn some [tricks](Tricks) to be even more productive in the terminal
+- `reveal-init` is in the Public Domain. Learn how to be more ethical as a
+software developer by reading
+[License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
