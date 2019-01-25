@@ -67,8 +67,8 @@ as `index.html` in order to make your own presentation slides content).
 <a name="skip-1">However</a>, the Reveal.js project folder contains a lot of
 files that you might not want to include in your own presentation project. Such
 files are, either for testing purposes, or for developers contributing to the
-Reveal.js project. Those unwanted files are bower.json, package.json,
-CONTRIBUTING.md, the ones in the `test` folder,...just to name a few.
+Reveal.js project. Those unwanted files are `bower.json`, `package.json`,
+`CONTRIBUTING.md`, the ones in the `test` folder,...just to name a few.
 
 As someone who just wants a presentation, you might find it a burden to delete
 those unnecessary files. Of course, you might leave them alone, but that would
