@@ -51,7 +51,8 @@ things possible on the Web. Reveal.js is beloved by thousands of people and I
 
 Some of the presentations made using Reveal.js are:
 - [Introduction to Reveal.js](https://revealjs.com)
-- [Visualizing 50 years of The Rolling Stones](http://rollingstones.vizzuality.com/) (a really good one!)
+- [Visualizing 50 years of The Rolling Stones](http://rollingstones.vizzuality.com/)
+(a really good one!)
 - [How to MicroPython](https://fragmuffin.github.io/howto-micropython/)
 - [WebGL through three.js](http://www.dimroc.com/reveal.js-threejs/)
 
