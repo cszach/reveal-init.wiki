@@ -1,5 +1,5 @@
-|Option|Longer equivalence|Value denotation|Description|
-|:--:|:--:|:---:|---|
+|   Option   |  Long option  |Value denotation|Description|
+|    :--:    |      :--:     |:---:|---|
 |`-h`<br/>`?`|   `--help`    |      |Display help information.|
 |    `-v`    |  `--version`  |      |Display program's version.|
 |    `-d`    |               | DIR  |Use _DIR_ as `$REVEAL_PATH` (temporarily).|
