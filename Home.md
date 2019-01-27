@@ -22,7 +22,7 @@ Menu
 
 1. [Getting Started](Getting-Started)
 2. [Advanced usage](Advanced-usage)
-3. [Summary Table: Options](Summary-Table:-Options)
+3. [Summary Table: Options](https://github.com/NOVAglow/reveal-init/wiki/Summary-Table:-Options)
 4. [Tricks](Tricks)
 5. [Diagnosing errors & warnings](Diagnosing-errors-&-warnings)
 6. [For Windows users](For-Windows-users)
