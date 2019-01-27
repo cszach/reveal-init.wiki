@@ -22,7 +22,8 @@ Menu
 
 1. [Getting Started](Getting-Started)
 2. [Advanced usage](Advanced-usage)
-3. [Tricks](Tricks)
-4. [Diagnosing errors & warnings](Diagnosing-errors-&-warnings)
-5. [For Windows users](For-Windows-users)
-6. [License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
+3. [Summary Table: Options](Summary-Table:-Options)
+4. [Tricks](Tricks)
+5. [Diagnosing errors & warnings](Diagnosing-errors-&-warnings)
+6. [For Windows users](For-Windows-users)
+7. [License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
