@@ -1,10 +1,10 @@
 <h1 align="center">Hey there!</h1>
 
 You have reached the _Advanced usage_ wiki page. The purpose of this page is to
-give you a complete tutorial on using `reveal-init`'s advanced options - which
-are the options that haven't been introduced in the [_Getting Started_][start]
-page. If you haven't read that page, you may want to do so first before reading
-this wiki page.
+give you a complete documentation on using `reveal-init`'s advanced options -
+which are the options that haven't been introduced in the
+[_Getting Started_][start] page. If you haven't read that page, you may want to
+do so first before reading this wiki page.
 
 [start]: Getting-Started
 
@@ -17,6 +17,13 @@ Table of Content
 4. [Tab length preference](#tab-length-preference)
 5. [Empty slides](#empty-slides)
     - [Example situation](#example-situation)
+6. [Temporary `REVEAL_PATH`](#temporary-reveal_path)
+7. [Importing all themes](#importing-all-themes)
+8. [Generic options](#generic-options)
+    1. [Viewing help with `-h`](#viewing-help-with--h)
+    2. [`-v`](#-v)
+9. [Conclusion](#conclusion)
+10. [What's next?](#whats-next)
 
 Before you start
 ----------------
@@ -31,15 +38,13 @@ mkdir ~/Slides
 ```
 
 Feel free to name the directory anything other than "`Slides`", but the name
-"`Slides`" will be used throughout this tutorial.
+"`Slides`" will be used throughout this page.
 
 Now move to the directory you just created:
 
 ```shell
 cd ~/Slides
 ```
-
-Okay! Let's go!
 
 Setting the presentation's title
 --------------------------------
@@ -126,11 +131,11 @@ slides will be in the slide deck. Here's an example.
 - - -
 ### Example situation
 
-A student is asked to present her thoughts on a recent global event. "Oh, what a
-rare occasion to show everyone that I'm a true JavaScript ninja.", she thought.
-So she decides to use a slide deck to aid her presentation. And that's going to
-be a Reveal.js slide deck of course. She comes up with a plan for the slide deck
-as follows:
+A student is asked to present her thoughts on a recent global event. So she
+decides to use a slide deck to aid her presentation. And that's going to be a
+Reveal.js slide deck of course. She comes up with a plan for the slide deck as
+follows:
+
 - There must be an "intro" slide and an "outro" slide, so that's 2.
 - The opinion is introduced in 1 slide.
 - The student has 3 arguments to argue that her opinion is legit. Each argument
@@ -160,3 +165,135 @@ in total, the first slide being non-empty (as it includes a header) followed by
 
 > **Note**: In a Reveal.js slide deck, there can be vertical slides, but
 `reveal-init` can only create horizontal slides.
+
+> **Note**: The `-n` option might seem to be a redundant option, as you can
+create slides on your own by adding `<section>` tags. Well, that's why `-n`
+wasn't introduced earlier in the tutorial.
+
+Temporary `REVEAL_PATH`
+-----------------------
+
+There exists situations where you wish to use a different path as `REVEAL_PATH`,
+but not permanently. In such situations, re-export the `REVEAL_PATH` variable is
+fine, but `reveal-init`'s `-d` option allows you to achieve the same goal. The
+`-d` argument itself must be followed by a path, which is the path to another
+Reveal.js clone.
+
+1. Copy the fine clone of Reveal.js to another directory in your home directory
+& name it "`reveal.js-test`"
+
+```shell
+cp -r $REVEAL_PATH ~/reveal.js-test
+```
+
+2. Remove the `js` directory in `~/reveal.js-test`
+
+```shell
+rm -r ~/reveal.js-test/js
+```
+
+3. Execute `reveal-init` to create a new slide deck, taking `~/reveal.js-test`
+as `REVEAL_PATH`
+
+```shell
+reveal-init -d ~/reveal.js-test deck-02
+```
+
+You should see something like this printed on the terminal, otherwise something
+is wrong with `reveal-init`:
+
+```
+Checking $REVEAL_PATH...
+ERROR /home/you_create/reveal.js-test/js/reveal.js not found.
+FATAL Fix the above problem(s) and try again.
+```
+
+`reveal-init` yields an error because `reveal.js` is missing. That's because you
+deleted the `js` directory in `~/reveal.js-test` earlier, and `reveal.js` is
+normally located in that directory.
+
+`reveal.js` must be presented in order for a Reveal.js slide deck to work.
+That's why `reveal-init` does not create any new slide deck if `reveal.js` is
+absent.
+
+4. Run `reveal-init` again, but without the `-d` option
+
+```shell
+reveal-init deck-02
+```
+
+A new slide deck has been generated at `deck-02`. This shows that the `-d`
+option only takes effect in executions of `reveal-init` with the presence of the
+`-d` option.
+
+**Conclusion**: The example above shows that `-d` is handy in testing
+`reveal-init`.
+
+Importing all themes
+--------------------
+
+Sometimes, it is reasonable to import all themes instead of just one. Such a
+situation exists when...
+- ...you haven't decided on any theme yet
+- ...you want to switch between themes (e.g. with the help of a plugin like
+[Menu](https://github.com/denehyg/reveal.js-menu))
+- ...and more
+
+To import all themes, just specify "all" as the value for the `-f` option:
+
+```shell
+reveal-init -f all deck-03
+```
+
+> **Note**: Importing a theme means copying the theme's CSS file and its SCSS
+source.
+
+Generic options
+---------------
+
+Like most command line applications, `reveal-init` has generic options.
+
+### Viewing help with `-h`
+
+Help information is included within the `reveal-init` program itself and is
+accessible by using the `-h` option.
+
+```shell
+reveal-init -h
+```
+
+Equivalent options are `--help` and `?`. The option to view help information
+must be given as the _first_ argument to `reveal-init`. All arguments that come
+after it are ignored.
+
+### `-v`
+
+To view what version of `reveal-init` you are using, invoke `-v`:
+
+```shell
+reveal-init -v
+```
+
+The option also has a longer equivalent option: `--version`. Like `-h` and its
+equivalence options, the option to view the program's version must be given as
+the _first_ argument to the program and all arguments that follow after are
+ignored.
+
+Conclusion
+----------
+
+You've reached the end of this wiki page. With all the options and features of
+`reveal-init` in mind, you should now be able to make extensive use of
+`reveal-init` to achieve more and to be more productive as a happy Reveal.js
+customer. Feel free to leave the wiki and move on, or get to know some tricks
+that are possible with `reveal-init` by reading [_Tricks_](Tricks).
+
+What's next?
+------------
+
+- Seeing errors? Know how to solve them by reading
+[_Diagnosing errors & warnings_](Diagnosing-errors-&-warnings)
+- Learn some [tricks](Tricks) to be even more productive in the terminal
+- `reveal-init` is in the Public Domain. Learn how to be more ethical as a
+software developer by reading
+[_License & Supporting the Public Domain_](License-&-Supporting-the-Public-Domain)
