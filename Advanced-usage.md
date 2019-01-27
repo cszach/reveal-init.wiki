@@ -11,6 +11,13 @@ this wiki page.
 Table of Content
 ----------------
 
+1. [Before you start](#before-you-start)
+2. [Setting the presentation's title](#setting-the-presentations-title)
+3. [A special value for `--header`](#a-special-value-for---header)
+4. [Tab length preference](#tab-length-preference)
+5. [Empty slides](#empty-slides)
+    - [Example situation](#example-situation)
+
 Before you start
 ----------------
 
@@ -138,7 +145,8 @@ So it appears that the slide deck is going to contain 11 slides.
 
 In that situation, the `-n` option might help. `-n` allows you to generate as
 many empty slides as you want. The option must be followed by a whole number,
-which is the input value for the option. Run the following Shell code:
+which is the input value for the option. Try running this, for example, to
+generate a slide deck with 10 empty slides.
 
 ```shell
 reveal-init -n 10 -f sky --header "My point of view" my_view
