@@ -288,6 +288,8 @@ You've reached the end of this wiki page. With all the options and features of
 user. Feel free to leave the wiki and move on, or get to know some tricks that
 are possible with `reveal-init` by reading [_Tricks_](Tricks).
 
+> **P.S.**: Don't forget to delete `~/Slides`.
+
 What's next?
 ------------
 
