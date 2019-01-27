@@ -114,13 +114,13 @@ other words, no header for you.
 Tab length preference
 ---------------------
 
-By default, `reveal-init` use 4-space tabs when creating `index.html`. If you
+By default, `reveal-init` uses 4-space tabs when creating `index.html`. If you
 prefer 2-space tabs, invoke `--short-tab`.
 
 There's also an inverse, which is `--long-tab`, that tells `reveal-init` to use
-4-space tabs. This makes `--long-tab` seems to be redundant because
-`reveal-init` uses 4-space tabs by default, but the presence of it enables a
-trick in `reveal-init`'s usage. This will be clear in [_Tricks_](Tricks).
+4-space tabs. This makes `--long-tab` seem to be redundant because `reveal-init`
+uses 4-space tabs by default, but the presence of it enables a trick in
+`reveal-init`'s usage. This will be apparent in [_Tricks_](Tricks).
 
 Empty slides
 ------------
@@ -174,10 +174,10 @@ Temporary `REVEAL_PATH`
 -----------------------
 
 There exists situations where you wish to use a different path as `REVEAL_PATH`,
-but not permanently. In such situations, re-export the `REVEAL_PATH` variable is
-fine, but `reveal-init`'s `-d` option allows you to achieve the same goal. The
-`-d` argument itself must be followed by a path, which is the path to another
-Reveal.js clone.
+but not permanently. In such situations, re-exporting the `REVEAL_PATH` variable
+is fine, but `reveal-init`'s `-d` option allows you to achieve the same goal.
+The `-d` argument itself must be followed by a path, which is the path to
+another Reveal.js clone.
 
 1. Copy the fine clone of Reveal.js to another directory in your home directory
 & name it "`reveal.js-test`"
@@ -285,8 +285,8 @@ Conclusion
 You've reached the end of this wiki page. With all the options and features of
 `reveal-init` in mind, you should now be able to make extensive use of
 `reveal-init` to achieve more and to be more productive as a happy Reveal.js
-customer. Feel free to leave the wiki and move on, or get to know some tricks
-that are possible with `reveal-init` by reading [_Tricks_](Tricks).
+user. Feel free to leave the wiki and move on, or get to know some tricks that
+are possible with `reveal-init` by reading [_Tricks_](Tricks).
 
 What's next?
 ------------
