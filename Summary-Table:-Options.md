@@ -1,4 +1,4 @@
-|   Option   |GNU Long option|Value denotation|Description|
+|   Option   |GNU long option|Value denotation|Description|
 |    :--:    |      :--:     |:---:|---|
 |`-h`<br/>`?`|   `--help`    |      |Display help information.|
 |    `-v`    |  `--version`  |      |Display program's version.|
