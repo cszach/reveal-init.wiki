@@ -50,7 +50,7 @@ Setting the presentation's title
 --------------------------------
 
 A Reveal.js slide deck is essentially a web page. And like any other web page,
-it may have a title, which is declared by the HTML `<title>` tag. The title is
+it may have a title, which is declared by the HTML's `<title>` tag. The title is
 normally displayed in the web browser's tab.
 
 To set a title for your slide deck, use the `-t` option (or its longer
