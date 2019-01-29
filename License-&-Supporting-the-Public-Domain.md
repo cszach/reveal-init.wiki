@@ -7,7 +7,7 @@ License
 > it for any purpose without any condition.
 
 As clearly stated in the [README][l-rme], `reveal-init` is licensed under [The
-Unlicense](unlicense.org). A copy of The Unlicense is included in the
+Unlicense](http://unlicense.org). A copy of The Unlicense is included in the
 repository (see the file _UNLICENSE_). The terms of The Unlicense are also
 applied to other documents and code found within the `reveal-init` GitHub
 repository, excluding the copy of The Unlicense.
