@@ -68,7 +68,7 @@ The purpose of this section is to raise awareness of a wonderful thing called
 ### What and Why the Public Domain?
 
 The Public Domain refers to all creative works (photographs, paintings,
-software, audio recordings, ...) that are not protected by copyright i.e.
+software, audio recordings,...) that are not protected by copyright i.e.
 everyone owns them and can use them for any purpose in any way. There are many
 ways that a piece of work can enter the Public Domain:
 
