@@ -117,8 +117,8 @@ license for something to work with a Public Domain software
 
 <p align="center">
     <i>
-    We make this dedication for the benefit of the public at large and to the
-    detriment of our heirs and successors.
+    We make this dedication for the benefit of the public at large<br />
+    and to the detriment of our heirs and successors.
     </i>
     <br />
     ~ from <a href="https://unlicense.org/#the-unlicense">The Unlicense</a>,
