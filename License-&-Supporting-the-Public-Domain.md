@@ -153,4 +153,4 @@ Several license options exist:
 [cc0]: https://creativecommons.org/publicdomain/zero/1.0/
 
 Among those three, the CC0 is the most strongly recommended license, with The
-Unlicense being not-so-inapplicable and the WTFPL being not-so-formal.
+Unlicense being not-so-applicable and the WTFPL being not-so-formal.
