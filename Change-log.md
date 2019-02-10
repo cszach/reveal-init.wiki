@@ -1,5 +1,5 @@
 Jump to version
-===============
+---------------
 
 - **Latest**: [2.0](#20)
 - 2.x: [**2.0**](#20) [2.0-rc](#20-release-candidate)
@@ -7,7 +7,7 @@ Jump to version
     [**1.0**](#10) [1.0-beta](#10-beta) [1.0-alpha](#10-alpha)
 
 2.0
-===
+---
 
 :heavy_check_mark: :heavy_check_mark: :heavy_check_mark: **Latest version**
 
@@ -22,7 +22,7 @@ systems)
 - Add support to create directories whose names start with a double dash `--`
 
 1.1
-===
+---
 
 Version bumped. Nothing else changed since 1.1 RC.
 
@@ -43,7 +43,7 @@ temporarily)
 plugin (an important fix!)
 
 1.0
-===
+---
 
 Minor changes.
 
