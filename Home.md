@@ -22,7 +22,7 @@ Menu
 
 ### Program
 
-1. [Change log](Chang-log)
+1. [Change log](Change-log)
 2. [License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
 
 ### Tutorials
