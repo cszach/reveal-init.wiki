@@ -20,10 +20,19 @@ menu below.
 Menu
 ----
 
+### Program
+
+1. [Change log](Chang-log)
+2. [License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
+
+### Tutorials
+
 1. [Getting Started](Getting-Started)
 2. [Advanced usage](Advanced-usage)
-3. [Summary Table: Options](https://github.com/NOVAglow/reveal-init/wiki/Summary-Table:-Options)
-4. [Tricks](Tricks)
-5. [Diagnosing errors & warnings](Diagnosing-errors-&-warnings)
-6. [For Windows users](For-Windows-users)
-7. [License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
+3. [Tricks](Tricks)
+
+### Manual
+
+1. [Summary Table: Options](https://github.com/NOVAglow/reveal-init/wiki/Summary-Table:-Options)
+2. [Diagnosing errors & warnings](Diagnosing-errors-&-warnings)
+3. [For Windows users](For-Windows-users)
