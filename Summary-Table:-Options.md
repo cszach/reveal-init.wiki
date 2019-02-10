@@ -3,6 +3,7 @@
 |`-h`<br/>`?`|   `--help`    |      |Display help information.|
 |    `-v`    |  `--version`  |      |Display program's version.|
 |    `-d`    |               | DIR  |Use _DIR_ as `$REVEAL_PATH` (temporarily).|
+|            |    `--git`    |      |Initiate the Reveal.js project as a Git repository.|
 |    `-t`    |   `--title`   |TITLE |Set _TITLE_ as the slide deck's `<title>`.|
 |    `-f`    |   `--theme`   |THEME |Import theme by copying `$REVEAL_PATH/css/theme/THEME`. Special values:<br><ul><li>`all`: Import all themes</li><li>`-`: Do not import theme</li></ul>|
 |            |`--plugin`<br>`--plugins`|PLUGINS|Import plugins. _PLUGINS_ is a list of plugins to use. Each plugin's name should be separated by a space and and the list must be ended with a hyphen ("-").|
