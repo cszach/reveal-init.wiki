@@ -5,6 +5,9 @@ personally via [e-mail](mailto:you_create@protonmail.com).
 Table of Content
 ----------------
 
+1. [Using `alias`](#using-alias)
+2. [`<h1>`'s inner HTML](#h1s-inner-html)
+
 Using `alias`
 -------------
 
