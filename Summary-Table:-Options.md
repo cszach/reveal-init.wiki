@@ -1,3 +1,6 @@
+The following table displays options (along with their descriptions) available
+in the latest stable release of `reveal-init`.
+
 |   Option   |Longer equivalence|Value denotation|Description|
 |    :--:    |      :--:     |:---:|---|
 |`-h`<br/>`?`|   `--help`    |      |Display help information.|
