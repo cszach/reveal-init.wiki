@@ -174,7 +174,7 @@ in order):
 - `script.js`
 - `index.js`
 
-Code here:
+Code here (version 1.1 RC and up):
 
 ```shell
 # Guess plugin's index JavaScript file from the plugin's directory name
