@@ -1,15 +1,21 @@
 Jump to version
 ---------------
 
-- **Latest**: [2.0](#20)
-- 2.x: [**2.0**](#20) [2.0-rc](#20-release-candidate)
+- **Latest**: [2.1](#21)
+- 2.x: [**2.1**](#21) [**2.0**](#20) [2.0-rc](#20-release-candidate)
 - 1.x: [**1.1**](#11) [1.1-rc](#11-release-candidate) [1.1-alpha](#11-alpha)
     [**1.0**](#10) [1.0-beta](#10-beta) [1.0-alpha](#10-alpha)
 
-2.0
+2.1
 ---
 
 :heavy_check_mark: :heavy_check_mark: :heavy_check_mark: **Latest version**
+
+- Minor fix
+- Add support for themes and plugins that are presented as hidden files
+
+2.0
+---
 
 - Added support for directories whose names contain whitespace (e.g. `my view`)
 
