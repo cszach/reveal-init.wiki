@@ -407,7 +407,7 @@ PLUGIN. `reveal-init` will then copy each plugin by copying its directory at
 give as plugins' names, run:
 
 ```shell
-ls $REVEAL_PATH/plugin
+find $REVEAL_PATH/plugin -maxdepth 1 -type d -not -name "plugin" -exec basename {} ';'
 ```
 
 - - -
