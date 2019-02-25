@@ -3,10 +3,47 @@ telling you that something has gone wrong and the program will fallback to the
 safe option, which is probably something you don't want. Let's see how we can
 deal with warnings and errors in `reveal-init`.
 
+How this page works
+-------------------
+
+Click on the warning/error/fatal message you are receiving. 2 subsections will
+be displayed: the _**Solution**_ subsection and the _**Technical information**_
+subsection.
+- The _**Solution**_ subsection gives instructions on how to solve the problem.
+- The _**Technical information**_ subsection displays an excerpt of
+`reveal-init` code that triggers the message. The excerpt is taken from the
+_latest_ version of `reveal-init`'s code. It is highly recommended to use the
+latest version of `reveal-init`.
+
+Common solutions
+----------------
+
+Just like how you turn a digital gadget off and turn it back on again to fix it,
+there are common solutions bound to `reveal-init`'s problems. Typically, there
+shouldn't be any presence of a warning/error/fatal message - as long as you've
+done the [setup](Getting-Started#setup) correctly.
+
+1. Make sure that the original directory structure of the Reveal.js repository
+is preserved. It basically states that:
+- There must be presences of `reveal.css` and `reveal.js` in `css/` and `js/`
+respectively
+- Themes are CSS files in `css/theme`
+- Plugins are directories in `plugin/`, each with a JavaScript file to be loaded
+from in it
+- `lib/` contains other stuff (fonts, CSS, JS libraries, etc.)
+2. Some buggy versions of `reveal-init` output error messages even if you've
+done nothing wrong. Make sure you are using the latest version of `reveal-init`.
+3. If you are using a modified version of `reveal-init`, trace the source code
+to identify the problem, or if you are using someone else's modified version of
+`reveal-init`, consult the modifier.
+4. Try executing `reveal-init` using `bash`.
+
 Warnings
 --------
 
 Select the warning message you are receiving to see the solution.
+
+**Note**: Square brackets denote parts of the warning messages that may vary.
 
 <details>
     <summary><code>--git: Git is not installed, option ignored</code></summary>
@@ -22,13 +59,16 @@ the directory where the Git executable lies in to `$PATH`.
 
 **Technical information**
 
-To detect if Git is installed, `reveal-init` runs `-z $(command -v git)` and see
-if it's true.
+```shell
+[ -z $(command -v git) ] \
+    && warn "--git: Git is not installed, option ignored" \
+    || git="true"
+```
 </details>
 
 
 <details>
-    <summary><code>$REVEAL_PATH is not set</code></summary>
+    <summary><code>[<i>$REVEAL_PATH</i>] is not set</code></summary>
 
 **Solution**
 
@@ -57,7 +97,37 @@ Any invalid value will cause `reveal-init` to stop running.
 
 **Technical information**
 
-To check if `$REVEAL_PATH` is empty, `reveal-init` uses `-z "$REVEAL_PATH"`.
+```shell
+if [ -z "$REVEAL_PATH" ]; then
+    warn "\$REVEAL_PATH is not set"
+    echo "reveal-init won't work without \$REVEAL_PATH, what now?"
+    echo "    1: Use the current directory as \$REVEAL_PATH (temporary)"
+    echo "    2: Set a value for \$REVEAL_PATH (temporary)"
+    echo "    3: Abort and set a permanent value for \$REVEAL_PATH"
+    read -p "[1|2|3] " option
+    echo $option
+
+    case "$option" in
+        "1")
+            echo "Okay, \$REVEAL_PATH is the current directory"
+            REVEAL_PATH="."
+            ;;
+        "2")
+            read -p "\$REVEAL_PATH: " REVEAL_PATH
+            [ -z "$REVEAL_PATH" ] && fatal "Invalid value for \$REVEAL_PATH"
+            ;;
+        "3")
+            echo "Then go set a value for it with 'export'"
+            echo "Aborting..."
+            exit 1
+            ;;
+        *)
+            echo "$option"
+            fatal "Invalid option, aborting.."
+            ;;
+    esac
+fi
+```
 </details>
 
 
@@ -77,18 +147,16 @@ slide deck without a theme?
 **Technical information**
 
 ```shell
-! [ -d "$REVEAL_PATH"/css/theme ] || [[ -z $(ls "$REVEAL_PATH"/css/theme) ]]
+! [ -d "$REVEAL_PATH"/css/theme ] || [[ -z $(ls -A "$REVEAL_PATH"/css/theme) ]] && \
+    warn "No theme found" && theme="-"
 ```
-
-If the above evaluates to true, `reveal-init` assumes that there's no theme
-available and pop the warning message.
 </details>
 
 
 <details>
     <summary>
-        <code>$REVEAL_PATH/lib/js/head.min.js not found, plugins won't be
-        loaded</code>
+        <code>[<i>$REVEAL_PATH</i>]/lib/js/head.min.js not found, plugins won't
+        be loaded</code>
     </summary>
 
 **Solution**
@@ -100,17 +168,12 @@ plugins you've listed with `--plugin` or `--plugins`.
 
 **Technical information**
 
-`reveal-init` assumes that `head.min.js` is not presented using the following
-conditional statement.
-
 ```shell
-! [ -f "$REVEAL_PATH"/lib/js/head.min.js ]
+! [ -f "$REVEAL_PATH"/lib/js/head.min.js ] && \
+    warn "$REVEAL_PATH/lib/js/head.min.js not found, plugins won't be loaded" && \
+    plugins="-"
 ```
-
-Even if `head.min.js` is presented on your computer, please make sure that it
-is sitting in the right place (that is, inside `$REVEAL_PATH/lib/js`).
 </details>
-
 
 <details>
     <summary><code>No plugin found</code></summary>
@@ -122,8 +185,6 @@ In each of those directories, there must be a main JavaScript file to be loaded
 from in `index.html`.
 
 **Technical information**
-
-To tell if there is any plugin available or not...
 
 - Before `reveal-init` 2.1:
 
@@ -141,8 +202,8 @@ To tell if there is any plugin available or not...
 
 <details>
     <summary>
-        <code>Failed to get plugin '$plugin''s JavaScript file to load from,
-        please do this manually</code>
+        <code>Failed to get plugin [<i>plugin</i>]'s JavaScript file to load
+        from, please do this manually</code>
     </summary>
 
 **Solution**
@@ -201,13 +262,15 @@ fi
 ```
 </details>
 
+
+
 Errors
 ------
 
 Select the error message you are receiving to see the solution.
 
 <details>
-    <summary><code>Directory '$1' exists</code></summary>
+    <summary><code>Directory [<i>...</i>] exists</code></summary>
 
 **Solution**
 
@@ -219,5 +282,88 @@ directory.
 
 ```shell
 [ -d "$1" ] && err "Directory '$1' exists" && exit 1
+```
+</details>
+
+
+<details>
+    <summary>
+        <code>Theme [<i>theme</i>]
+        ([<i>$REVEAL_PATH</i>]/css/theme/[<i>theme</i>].css) not found</code>
+    </summary>
+
+**Solution**
+
+- Make sure the theme is presented in `$REVEAL_PATH/css/theme/` as a CSS file.
+- Specify the theme's name correctly. Valid inputs to the `-f` or the `--theme`
+options can be listed line-by-line by using `find` like so:
+
+```shell
+find $REVEAL_PATH/css/theme -type f -name "*.css" -exec basename -s .css {} ';'
+```
+
+**Technical information**
+
+```shell
+. . .
+elif [ -f "$REVEAL_PATH"/css/theme/$1.css ]; then
+    theme="$1"
+else
+    err "Theme '$1' ($REVEAL_PATH/css/theme/$1.css) not found"
+. . .
+```
+</details>
+
+
+<details>
+    <summary>
+        <code>Plugin [<i>plugin</i>]
+        ([<i>$REVEAL_PATH</i>]/plugin/[<i>plugin</i>]) not found</code>
+    </summary>
+
+**Solution**
+
+- Make sure all plugins specified are presented in `$REVEAL_PATH/plugin/` as
+directories. If you have a plugin that is presented in the `plugin/` directory
+as a JavaScript file, place it in a new folder instead.<sup>(\*)</sup>
+- Specify the plugins' names correctly. Accepted names can be listed
+line-by-line using the following Shell command:
+
+```shell
+find $REVEAL_PATH/plugin -maxdepth 1 -type d -not -name "plugin" -exec basename {} ';'
+```
+
+> **(\*)**: Although it seems that Reveal.js plugins don't have to be presented
+as directories, `reveal-init` recognizes only those that are presented as
+directories, even in the current latest stable release. This is considered to be
+a `reveal-init`'s problem and it will be fixed soon.
+
+**Technical information**
+
+```shell
+[ -d "$REVEAL_PATH"/plugin/$1 ] \
+  && [[ $plugins != "-" ]] && plugins="$plugins$1 " \
+  || err "Plugin '$1' ("$REVEAL_PATH"/plugin/$1) not found"
+```
+</details>
+
+
+<details>
+    <summary>
+        <code>-n: Invalid input for number of slides, option ignored</code>
+    </summary>
+
+**Solution**
+
+Only positive integers are accepted.
+
+**Technical information**
+
+A regular expression is used to detect if the input is a positive integer.
+
+```shell
+[[ $1 =~ ^[0-9]+$ ]] \
+  && n_slide=$1 \
+  || err "-n: Invalid input for number of slides, option ignored"
 ```
 </details>
