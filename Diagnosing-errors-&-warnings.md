@@ -72,7 +72,7 @@ the directory where the Git executable lies in to `$PATH`.
 
 **Solution**
 
-That means `$REVEAL_PATH` is either not set or is set to an empty string. A
+That means `REVEAL_PATH` is either not set or is set to an empty string. A
 prompt will appear as in the following snippet:
 
 ```
