@@ -1,13 +1,28 @@
+_The original purpose of this wiki page was to provide the necessary information
+that can be used to solve the problems they are having with `reveal-init`. The
+page has been extended to a wider scope._
+
 Seeing warning or error messages? Even if it's a warning, `reveal-init` is
-telling you that something has gone wrong and the program will fallback to the
+telling you that something has gone wrong and the program will fallback to a
 safe option, which is probably something you don't want. Let's see how we can
 deal with warnings and errors in `reveal-init`.
 
 Table of Content
 ----------------
 
-1. [Specification](#specification)
-2. [How this page works](#how-this-page-works)
+1. [Specification][spec]
+2. [Warnings][warns]
+3. [Errors][errs]
+4. [Fatal][fatal]
+5. [Appendix A: Common solutions][appendix-a]
+6. [Appendix B: Reveal.js repository's Directory Structure][appendix-b]
+
+[spec]: #specification
+[warns]: #warnings
+[errs]: #errors
+[fatal]: #fatal
+[appendix-a]: #appendix-a-common-solutions
+[appendix-b]: #appendix-b-revealjs-repositorys-directory-structure
 
 Specification
 -------------
@@ -21,18 +36,19 @@ problem can be manually resolved later
 - **Fatal**: Something is wrong, making `reveal-init` unable to perform its
 specialized task (no new slide deck project will be created)
 
-Superscripts
-------------
 
-**(\*)**: The problem is caused by modifications of the directory structure of
-the Reveal.js repository at `$REVEAL_PATH`. The solution is to fix the directory
-structure so that it matches the original one (see [Appendix: Reveal.js
-repository's Directory Structure](#appendix:-reveal-js-repository-s-directory-structure)).
-
-Warnings
+Messages
 --------
 
-Select the warning message you are receiving to see the solution.
+Click on the warning/error/fatal messages you are receiving. 2 subsections will
+be displayed: the _**Solution**_ subsection and the _**Technical information**_
+subsection.
+- The **Solution** subsection gives you the possible solutions to solve the
+problem
+- The **Technical information** shows an excerpt of `reveal-init`'s latest
+version's source code that triggers the message you're receiving
+
+### Warnings
 
 <details>
     <summary><code>--git: Git is not installed, option ignored</code></summary>
@@ -277,11 +293,7 @@ fi
 
 
 
-Errors
-------
-
-Select the error message you are receiving to see the solution.
-
+### Errors
 
 <details>
     <summary>
@@ -381,8 +393,8 @@ Make sure `$REVEAL_PATH/css/reveal.css` exists.
 </details>
 
 
-Fatal
------
+
+### Fatal
 
 <details>
     <summary><code>Directory [<i>...</i>] exists</code></summary>
