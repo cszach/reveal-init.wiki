@@ -279,7 +279,7 @@ Generated a new slide deck at barebone.
 ```
 
 If you instead see error messages (the ones that start with "ERROR" in color
-red), you may need to consult [this wiki page](Diagnosing-errors-&-warnings) to
+red), you may need to consult [this wiki page](Errors-&-warnings) to
 fix the problem.
 
 Otherwise, you've got `reveal-init` running successfully! You can view the
@@ -471,7 +471,7 @@ What's next?
 - Explore the full potential of `reveal-init` by knowing the
 [Advanced usage](Advanced-usage)
 - Seeing errors? Know how to solve them by reading
-[_Diagnosing errors & warnings_](Diagnosing-errors-&-warnings)
+[_Errors & warnings_](Errors-&-warnings)
 - Learn some [tricks](Tricks) to be even more productive in the terminal
 - `reveal-init` is in the Public Domain. Learn how to be more ethical as a
 software developer by reading

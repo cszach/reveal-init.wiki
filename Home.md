@@ -39,5 +39,5 @@ Menu
 ### Manual
 
 1. [Summary Table: Options](https://github.com/NOVAglow/reveal-init/wiki/Summary-Table:-Options)
-2. [Diagnosing errors & warnings](Diagnosing-errors-&-warnings)
+2. [Errors & warnings](Errors-&-warnings)
 3. [For Windows users](For-Windows-users)

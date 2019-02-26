@@ -295,7 +295,7 @@ What's next?
 
 - [All `reveal-init` options summarized in a table][ll1]
 - Seeing errors? Know how to solve them by reading
-[_Diagnosing errors & warnings_](Diagnosing-errors-&-warnings)
+[_Errors & warnings_](Errors-&-warnings)
 - Learn some [tricks](Tricks) to be even more productive in the terminal
 - `reveal-init` is in the Public Domain. Learn how to be more ethical as a
 software developer by reading
