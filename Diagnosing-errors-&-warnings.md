@@ -3,6 +3,18 @@ telling you that something has gone wrong and the program will fallback to the
 safe option, which is probably something you don't want. Let's see how we can
 deal with warnings and errors in `reveal-init`.
 
+Specification
+-------------
+
+- **Warning**: Something is wrong but fallback options are available or the
+problem can be manually resolved later
+- **Error**:
+    - Something is wrong and there's no fallback option
+    - Something is wrong and will lead to the program's termination, but is not
+    categorized as fatal in order to provide detailed information
+- **Fatal**: Something is wrong, making `reveal-init` unable to perform its
+specialized task (no new slide deck project will be created)
+
 How this page works
 -------------------
 
@@ -14,6 +26,9 @@ subsection.
 `reveal-init` code that triggers the message. The excerpt is taken from the
 _latest_ version of `reveal-init`'s code. It is highly recommended to use the
 latest version of `reveal-init`.
+
+In each message, square brackets denote parts of the warning messages that may
+vary.
 
 Common solutions
 ----------------
@@ -42,8 +57,6 @@ Warnings
 --------
 
 Select the warning message you are receiving to see the solution.
-
-**Note**: Square brackets denote parts of the warning messages that may vary.
 
 <details>
     <summary><code>--git: Git is not installed, option ignored</code></summary>
@@ -269,22 +282,6 @@ Errors
 
 Select the error message you are receiving to see the solution.
 
-<details>
-    <summary><code>Directory [<i>...</i>] exists</code></summary>
-
-**Solution**
-
-This means that the directory you want to initiate your new slide deck in is
-already presented. Try a different directory name or remove the presented
-directory.
-
-**Technical information**
-
-```shell
-[ -d "$1" ] && err "Directory '$1' exists" && exit 1
-```
-</details>
-
 
 <details>
     <summary>
@@ -365,5 +362,34 @@ A regular expression is used to detect if the input is a positive integer.
 [[ $1 =~ ^[0-9]+$ ]] \
   && n_slide=$1 \
   || err "-n: Invalid input for number of slides, option ignored"
+```
+</details>
+
+
+<details>
+    <summary><code>[<i>$REVEAL_PATH</i>]/css/reveal.css not found</code></summary>
+
+**Solution**
+
+**Technical information**
+</details>
+
+
+Fatal
+-----
+
+<details>
+    <summary><code>Directory [<i>...</i>] exists</code></summary>
+
+**Solution**
+
+This means that the directory you want to initiate your new slide deck in is
+already presented. Try a different directory name or remove the presented
+directory.
+
+**Technical information**
+
+```shell
+[ -d "$1" ] && err "Directory '$1' exists" && exit 1
 ```
 </details>
