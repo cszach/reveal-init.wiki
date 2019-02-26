@@ -6,7 +6,8 @@ deal with warnings and errors in `reveal-init`.
 Table of Content
 ----------------
 
-
+1. [Specification](#specification)
+2. [How this page works](#how-this-page-works)
 
 Specification
 -------------
@@ -19,8 +20,6 @@ problem can be manually resolved later
     categorized as fatal in order to provide detailed information
 - **Fatal**: Something is wrong, making `reveal-init` unable to perform its
 specialized task (no new slide deck project will be created)
-
-
 
 Superscripts
 ------------
