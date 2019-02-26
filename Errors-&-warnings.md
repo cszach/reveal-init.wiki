@@ -11,20 +11,20 @@ Table of Content
 ----------------
 
 1. [Specification][spec]
-2. [Messages][msg]
+2. [Common solutions][common]
+3. [Messages][msg]
     - [Warnings][warns]
     - [Errors][errs]
     - [Fatal][fatal]
-3. [Appendix A: Common solutions][appendix-a]
-4. [Appendix B: Reveal.js repository's Directory Structure][appendix-b]
+4. [Appendix: Reveal.js repository's Directory Structure][dir]
 
 [spec]: #specification
+[common]: #common-solutions
 [msg]: #messages
 [warns]: #warnings
 [errs]: #errors
 [fatal]: #fatal
-[appendix-a]: #appendix-a-common-solutions
-[appendix-b]: #appendix-b-revealjs-repositorys-directory-structure
+[dir]: #appendix-revealjs-repositorys-directory-structure
 
 Specification
 -------------
@@ -37,6 +37,24 @@ problem can be manually resolved later
     categorized as fatal in order to provide detailed information
 - **Fatal**: Something is wrong, making `reveal-init` unable to perform its
 specialized task (no new slide deck project will be created)
+
+
+Common solutions
+----------------
+
+Just like how you turn a digital gadget off and turn it back on again to fix it,
+there are common solutions bound to `reveal-init`'s problems. Typically, there
+shouldn't be any presence of a warning/error/fatal message - as long as you've
+done the [setup](Getting-Started#setup) correctly.
+
+1. Make sure that the original directory structure of the Reveal.js repository
+is preserved (please refer to [the appendix][dir]).
+2. Some buggy versions of `reveal-init` output error messages even if you've
+done nothing wrong. Make sure you are using the latest version of `reveal-init`.
+3. If you are using a modified version of `reveal-init`, trace the source code
+to identify the problem, or if you are using someone else's modified version of
+`reveal-init`, consult the modifier.
+4. Try executing `reveal-init` using `bash`.
 
 
 Messages
@@ -506,24 +524,7 @@ done
 
 
 
-Appendix A: Common solutions
-----------------------------
-
-Just like how you turn a digital gadget off and turn it back on again to fix it,
-there are common solutions bound to `reveal-init`'s problems. Typically, there
-shouldn't be any presence of a warning/error/fatal message - as long as you've
-done the [setup](Getting-Started#setup) correctly.
-
-1. Make sure that the original directory structure of the Reveal.js repository
-is preserved (please refer to [_Appendix B_][appendix-b]).
-2. Some buggy versions of `reveal-init` output error messages even if you've
-done nothing wrong. Make sure you are using the latest version of `reveal-init`.
-3. If you are using a modified version of `reveal-init`, trace the source code
-to identify the problem, or if you are using someone else's modified version of
-`reveal-init`, consult the modifier.
-4. Try executing `reveal-init` using `bash`.
-
-Appendix B: Reveal.js repository's Directory Structure
+Appendix: Reveal.js repository's Directory Structure
 ------------------------------------------------------
 
 This is the unmodified directory structure of the Reveal.js repository. Some
