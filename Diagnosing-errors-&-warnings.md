@@ -3,6 +3,11 @@ telling you that something has gone wrong and the program will fallback to the
 safe option, which is probably something you don't want. Let's see how we can
 deal with warnings and errors in `reveal-init`.
 
+Table of Content
+----------------
+
+
+
 Specification
 -------------
 
@@ -15,43 +20,15 @@ problem can be manually resolved later
 - **Fatal**: Something is wrong, making `reveal-init` unable to perform its
 specialized task (no new slide deck project will be created)
 
-How this page works
--------------------
 
-Click on the warning/error/fatal message you are receiving. 2 subsections will
-be displayed: the _**Solution**_ subsection and the _**Technical information**_
-subsection.
-- The _**Solution**_ subsection gives instructions on how to solve the problem.
-- The _**Technical information**_ subsection displays an excerpt of
-`reveal-init` code that triggers the message. The excerpt is taken from the
-_latest_ version of `reveal-init`'s code. It is highly recommended to use the
-latest version of `reveal-init`.
 
-In each message, square brackets denote parts of the warning messages that may
-vary.
+Superscripts
+------------
 
-Common solutions
-----------------
-
-Just like how you turn a digital gadget off and turn it back on again to fix it,
-there are common solutions bound to `reveal-init`'s problems. Typically, there
-shouldn't be any presence of a warning/error/fatal message - as long as you've
-done the [setup](Getting-Started#setup) correctly.
-
-1. Make sure that the original directory structure of the Reveal.js repository
-is preserved. It basically states that:
-- There must be presences of `reveal.css` and `reveal.js` in `css/` and `js/`
-respectively
-- Themes are CSS files in `css/theme`
-- Plugins are directories in `plugin/`, each with a JavaScript file to be loaded
-from in it
-- `lib/` contains other stuff (fonts, CSS, JS libraries, etc.)
-2. Some buggy versions of `reveal-init` output error messages even if you've
-done nothing wrong. Make sure you are using the latest version of `reveal-init`.
-3. If you are using a modified version of `reveal-init`, trace the source code
-to identify the problem, or if you are using someone else's modified version of
-`reveal-init`, consult the modifier.
-4. Try executing `reveal-init` using `bash`.
+**(\*)**: The problem is caused by modifications of the directory structure of
+the Reveal.js repository at `$REVEAL_PATH`. The solution is to fix the directory
+structure so that it matches the original one (see [Appendix: Reveal.js
+repository's Directory Structure](#appendix:-reveal-js-repository-s-directory-structure)).
 
 Warnings
 --------
@@ -107,6 +84,30 @@ the program stops.
 `export`).
 
 Any invalid value will cause `reveal-init` to stop running.
+
+Another possible cause for the problem is a change in environment and (as a
+consequence) the environment variables. The following Shell session demonstrates
+this (the prompt string is "`$`"):
+
+```
+$ whoami
+you_create
+$ echo $REVEAL_PATH
+/home/you_create/Projects/Forks/reveal.js
+$ sudo whoami
+root
+$ sudo sh /home/you_create/.local/bin/reveal-init barebone
+WARNING REVEAL_PATH is not set.
+. . .
+```
+
+Make sure `REVEAL_PATH` is set when you change to a different terminal
+environment. When running `sudo`, for example, the `REVEAL_PATH` variable can be
+kept by using the `--preserve-env` option:
+
+```
+sudo --preserve-env=REVEAL_PATH sh /home/you_create/.local/bin/reveal-init barebone
+```
 
 **Technical information**
 
@@ -371,7 +372,13 @@ A regular expression is used to detect if the input is a positive integer.
 
 **Solution**
 
+Make sure `$REVEAL_PATH/css/reveal.css` exists.
+
 **Technical information**
+
+```shell
+! [ -f "$REVEAL_PATH"/css/reveal.css ] && err "$REVEAL_PATH/css/reveal.css not found"
+```
 </details>
 
 
@@ -393,3 +400,29 @@ directory.
 [ -d "$1" ] && err "Directory '$1' exists" && exit 1
 ```
 </details>
+
+Appendix A: Common solutions
+----------------------------
+
+Just like how you turn a digital gadget off and turn it back on again to fix it,
+there are common solutions bound to `reveal-init`'s problems. Typically, there
+shouldn't be any presence of a warning/error/fatal message - as long as you've
+done the [setup](Getting-Started#setup) correctly.
+
+1. Make sure that the original directory structure of the Reveal.js repository
+is preserved. It basically states that:
+- There must be presences of `reveal.css` and `reveal.js` in `css/` and `js/`
+respectively
+- Themes are CSS files in `css/theme`
+- Plugins are directories in `plugin/`, each with a JavaScript file to be loaded
+from in it
+- `lib/` contains other stuff (fonts, CSS, JS libraries, etc.)
+2. Some buggy versions of `reveal-init` output error messages even if you've
+done nothing wrong. Make sure you are using the latest version of `reveal-init`.
+3. If you are using a modified version of `reveal-init`, trace the source code
+to identify the problem, or if you are using someone else's modified version of
+`reveal-init`, consult the modifier.
+4. Try executing `reveal-init` using `bash`.
+
+Appendix B: Reveal.js repository's Directory Structure
+----------------------------------------------------
