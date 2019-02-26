@@ -11,13 +11,15 @@ Table of Content
 ----------------
 
 1. [Specification][spec]
-2. [Warnings][warns]
-3. [Errors][errs]
-4. [Fatal][fatal]
-5. [Appendix A: Common solutions][appendix-a]
-6. [Appendix B: Reveal.js repository's Directory Structure][appendix-b]
+2. [Messages][msg]
+    - [Warnings][warns]
+    - [Errors][errs]
+    - [Fatal][fatal]
+3. [Appendix A: Common solutions][appendix-a]
+4. [Appendix B: Reveal.js repository's Directory Structure][appendix-b]
 
 [spec]: #specification
+[msg]: #messages
 [warns]: #warnings
 [errs]: #errors
 [fatal]: #fatal
@@ -29,7 +31,7 @@ Specification
 
 - **Warning**: Something is wrong but fallback options are available or the
 problem can be manually resolved later
-- **Error**:
+- **Error**: A more severe problem has occurred
     - Something is wrong and there's no fallback option
     - Something is wrong and will lead to the program's termination, but is not
     categorized as fatal in order to provide detailed information
@@ -45,8 +47,8 @@ be displayed: the _**Solution**_ subsection and the _**Technical information**_
 subsection.
 - The **Solution** subsection gives you the possible solutions to solve the
 problem
-- The **Technical information** shows an excerpt of `reveal-init`'s latest
-version's source code that triggers the message you're receiving
+- The **Technical information** shows an excerpt of `reveal-init`'s _latest
+version_'s source code that triggers the message you're receiving
 
 ### Warnings
 
@@ -393,8 +395,54 @@ Make sure `$REVEAL_PATH/css/reveal.css` exists.
 </details>
 
 
+<details>
+    <summary><code>[<i>$REVEAL_PATH</i>]/js/reveal.js not found</code></summary>
+
+**Solution**
+
+Make sure `$REVEAL_PATH/css/reveal.css` exists.
+
+**Technical information**
+
+```shell
+! [ -f "$REVEAL_PATH"/js/reveal.js ] && err "$REVEAL_PATH/js/reveal.js not found"
+```
+</details>
+
+
 
 ### Fatal
+
+<details>
+    <summary><code>Directory name not given.</code></summary>
+
+**Solution**
+
+The message is triggered if you don't give `reveal-init` command line arguments.
+To solve the problem:
+- Specify a generic option, like `-h` or `-v`:
+```shell
+reveal-init -h
+reveal-init --help
+reveal-init ?
+reveal-init -v
+reveal-init --version
+```
+- Specify an output directory (either as the only argument or as the last
+argument). This is where `reveal-init` will copy files to. Additionally, specify
+non-generic options such as `-n`, `--git`, `--theme`:
+```shell
+reveal-init barebone
+reveal-init -f league --title "An example slide deck" --header _TITLE example
+```
+
+**Technical information**
+
+```shell
+[ $# -eq 0 ] && \
+    fatal "Directory name not given.\nInvoke '--help' for more information"
+```
+</details>
 
 <details>
     <summary><code>Directory [<i>...</i>] exists</code></summary>
@@ -412,6 +460,52 @@ directory.
 ```
 </details>
 
+<details>
+    <summary><code>Invalid option [<i>option</i>], aborting...</code></summary>
+
+**Solution**
+
+This means you've given `reveal-init` an invalid option that `reveal-init`
+refuses to take. To see all valid options, refer to the help information by
+running:
+```shell
+reveal-init -h
+```
+
+**Technical information**
+
+```shell
+for arg in "$@"
+do
+    . . .
+
+    case $opt in
+        . . .
+        *)
+            case $1 in
+                "-d" | "-t" | "-title" | "--title" | "-f" | "-theme" | "--theme" \
+                | "-plugin" | "--plugin" | "-plugins" | "--plugins" \
+                | "-header" | "--header" | "-n")
+                    opt=$1;;
+                "--git")
+                    [ -z $(command -v git) ] \
+                        && warn "--git: Git is not installed, option ignored" \
+                        || git="true"
+                    ;;
+                "--short-tab") t="  ";;
+                "--long-tab") t="    ";;
+                *) fatal "Invalid option '$1', aborting..." && exit 1;;
+            esac
+            ;;
+    esac
+    shift
+done
+```
+
+</details>
+
+
+
 Appendix A: Common solutions
 ----------------------------
 
@@ -421,13 +515,7 @@ shouldn't be any presence of a warning/error/fatal message - as long as you've
 done the [setup](Getting-Started#setup) correctly.
 
 1. Make sure that the original directory structure of the Reveal.js repository
-is preserved. It basically states that:
-- There must be presences of `reveal.css` and `reveal.js` in `css/` and `js/`
-respectively
-- Themes are CSS files in `css/theme`
-- Plugins are directories in `plugin/`, each with a JavaScript file to be loaded
-from in it
-- `lib/` contains other stuff (fonts, CSS, JS libraries, etc.)
+is preserved (please refer to [_Appendix B_][appendix-b]).
 2. Some buggy versions of `reveal-init` output error messages even if you've
 done nothing wrong. Make sure you are using the latest version of `reveal-init`.
 3. If you are using a modified version of `reveal-init`, trace the source code
@@ -436,4 +524,31 @@ to identify the problem, or if you are using someone else's modified version of
 4. Try executing `reveal-init` using `bash`.
 
 Appendix B: Reveal.js repository's Directory Structure
-----------------------------------------------------
+------------------------------------------------------
+
+This is the unmodified directory structure of the Reveal.js repository. Some
+parts are omitted. `reveal-init` assumes that the repository's clone on your
+computer strictly follows the directory structure.
+
+Elements in **bold** text are required at all times. Elements in **_italics &
+bold_** may be required in certain situations (e.g. `plugin/` is in italics &
+bold because it is not necessary if you don't wish to use any plugin).
+
+- **`index.html`**: Contains the slide deck's content.
+- **`css/`**: Contains the primary stylesheet, themes, and some other things.
+    - **`reveal.css`**: The slide deck's primary stylesheet]
+    - **_`theme`_**:
+        - **_CSS files_**: Loadable themes, given as CSS files
+        - `source/`: The SCSS source of the themes
+        - `template/`: Contains necessary files to create a custom theme
+    - `print/`: Necessary files to be used for PDF-exporting
+- **`js/`**:
+    - **`reveal.js`**: The primary JavaScript file
+- **_`plugin/`_**: Contains Reveal.js plugins, usually presented as directories.
+Each plugin must present a main JavaScript file that will be loaded when the
+slide deck is opened
+- **_`lib/`_**: Contains CSS & JSlibraries, as well as other assets like fonts
+    - `css/`
+        - `zenburn.css`: `highlight.js`'s theme for code syntax highlighting
+    - **_`js/`_**
+        - **_`head.min.js`_**: Required to load Reveal.js plugins
