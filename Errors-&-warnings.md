@@ -1,7 +1,3 @@
-_The original purpose of this wiki page was to provide the necessary information
-that can be used to solve the problems they are having with `reveal-init`. The
-page has been extended to a wider scope._
-
 Seeing warning or error messages? Even if it's a warning, `reveal-init` is
 telling you that something has gone wrong and the program will fallback to a
 safe option, which is probably something you don't want. Let's see how we can
