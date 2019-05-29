@@ -26,7 +26,7 @@ Jump to version
 2.1
 ---
 
-:heavy_check_mark: :heavy_check_mark: :heavy_check_mark: **Latest version**
+:heavy_check_mark: **Latest version**
 
 - Minor fix
 - Add support for themes and plugins that are presented as hidden files
