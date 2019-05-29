@@ -1,7 +1,10 @@
+Contemporary options
+--------------------
+
 The following table displays options (along with their descriptions) available
 in the latest stable release of `reveal-init`.
 
-|   Option   |Longer equivalence|Value denotation|Description|
+|   Option   |Long option|Input denotation|Description|
 |    :--:    |      :--:     |:---:|---|
 |`-h`<br/>`?`|   `--help`    |      |Display help information.|
 |    `-v`    |  `--version`  |      |Display program's version.|
@@ -14,3 +17,13 @@ in the latest stable release of `reveal-init`.
 |    `-n`    |               | NUM  |Create _NUM_ empty horizontal slides (_NUM_ must be a whole number).|
 |            | `--short-tab` |      |Use 2-space tabs in `index.html`.|
 |            | `--long-tab`  |      |Use 4-space tabs in `index.html` (default).|
+
+Obsolete options
+----------------
+
+These options are absent in the latest stable release of `reveal-init`, but are
+available in older versions.
+
+|   Option   |Long option|Input denotation|Description|
+|    :--:    |      :--:     |:---:|---|
+||`--help-page`||View the help information in the `less` pager program. **_Obsolete since version 1.1 RC._**|
