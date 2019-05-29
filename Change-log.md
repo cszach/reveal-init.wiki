@@ -1,10 +1,27 @@
 Jump to version
 ---------------
 
-- **Latest**: [2.1](#21)
-- 2.x: [**2.1**](#21) [**2.0**](#20) [2.0-rc](#20-release-candidate)
-- 1.x: [**1.1**](#11) [1.1-rc](#11-release-candidate) [1.1-alpha](#11-alpha)
-    [**1.0**](#10) [1.0-beta](#10-beta) [1.0-alpha](#10-alpha)
+<table>
+    <tr>
+        <td align="center"><b>Latest</b></td>
+        <td align="center"><a href="#21"><b>2.1</b></a></td>
+    </tr>
+    <tr>
+        <td align="center"><b>2.x</b></td>
+        <td align="center"><a href="#21"><b>2.1</b></a></td>
+        <td align="center"><a href="#20"><b>2.0</b></a></td>
+        <td align="center"><a href="#20-release-candidate">2.0-rc</a></td>
+    </tr>
+    <tr>
+        <td align="center"><b>1.x</b></td>
+        <td align="center"><a href="#11"><b>1.1</b></a></td>
+        <td align="center"><a href="#11-release-candidate">1.1-rc</a></td>
+        <td align="center"><a href="#11-alpha">1.1-alpha</a></td>
+        <td align="center"><a href="#10"><b>1.0</b></a></td>
+        <td align="center"><a href="#10-beta">1.0-beta</a></td>
+        <td align="center"><a href="#10-alpha">1.0-alpha</a></td>
+    </tr>
+</table>
 
 2.1
 ---
