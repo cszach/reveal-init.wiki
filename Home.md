@@ -20,7 +20,7 @@ menu below. Please note that the wiki pages get updated as new versions of
 true for the latest version (either the latest pre-release or the latest stable
 release), but may be false for older versions of `reveal-init`. It is highly
 recommended to update to the latest stable version of `reveal-init` whenever a
-new one come out.
+new one is released.
 
 Menu
 ----
