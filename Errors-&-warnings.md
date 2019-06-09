@@ -544,7 +544,7 @@ bold because it is not necessary if you don't wish to use any plugin).
 - **_`plugin/`_**: Contains Reveal.js plugins, usually presented as directories.
 Each plugin must present a main JavaScript file that will be loaded when the
 slide deck is opened
-- **_`lib/`_**: Contains CSS & JSlibraries, as well as other assets like fonts
+- **_`lib/`_**: Contains CSS & JS libraries, as well as other assets like fonts
     - `css/`
         - `zenburn.css`: `highlight.js`'s theme for code syntax highlighting
     - **_`js/`_**
