@@ -78,4 +78,4 @@ reveal-init --header "The Psychology<br /><span style=\"font-size: 0.7em\">of</s
 |![](img/tricks/03.png)|![](img/tricks/04.png)|
 |:---:|:---:|
 
-Remember to escape necessary characters.
+Remember to escape characters when necessary.
