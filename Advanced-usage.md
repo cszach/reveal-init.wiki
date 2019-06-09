@@ -275,7 +275,7 @@ reveal-init -v
 ```
 
 The option also has a longer equivalent option: `--version`. Like `-h` and its
-equivalence options, the option to view the program's version must be given as
+equivalent options, the option to view the program's version must be given as
 the _first_ argument to the program and all arguments that follow after are
 ignored.
 
