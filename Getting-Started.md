@@ -47,7 +47,7 @@ If you don't know what Reveal.js is, you should probably [check it out
 first][revealjs-repo]. It's an awesome framework that you can use to build a
 presentation using Web technologies, such as HTML, CSS, JavaScript,...all the
 things possible on the Web. Reveal.js is beloved by thousands of people and I
-([@NOVAglow](https://github.com/NOVAglow)) am one of them.
+([@you-create](https://github.com/you-create)) am one of them.
 
 Some of the presentations made using Reveal.js are:
 - [Introduction to Reveal.js](https://revealjs.com)
