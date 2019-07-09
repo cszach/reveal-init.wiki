@@ -120,7 +120,7 @@ Setup
 2. It copies files from an existing clone of the Reveal.js project files
 3. It relies on an environment variable called "`REVEAL_PATH`"
 
-The setup process is divided into 3 parts which corresponds to those
+The setup process is divided into 3 parts which correspond to those
 properties:
 1. [Getting a Shell installed][setup-1]
 2. [Clone the Reveal.js repository][setup-2]
