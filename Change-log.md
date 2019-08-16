@@ -31,8 +31,8 @@ Jump to version
     </tr>
 </table>
 
-3.0
----
+3.0 Alpha
+---------
 
 :heavy_exclamation_mark: **Latest unstable version**
 
