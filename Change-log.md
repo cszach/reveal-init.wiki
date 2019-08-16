@@ -3,8 +3,16 @@ Jump to version
 
 <table>
     <tr>
-        <td align="center"><b>Latest</b></td>
+        <td align="center"><b>Latest stable</b></td>
         <td align="center"><a href="#21"><b>2.1</b></a></td>
+    </tr>
+    <tr>
+        <td align="center"><b>Latest unstable</b></td>
+        <td align="center"><a href="#30-alpha"><b>3.0-alpha</b></a></td>
+    </tr>
+    <tr>
+        <td align="center"><b>3.x</b></td>
+        <td align="center"><a href="#30-alpha">3.0-alpha</a></td>
     </tr>
     <tr>
         <td align="center"><b>2.x</b></td>
@@ -23,10 +31,23 @@ Jump to version
     </tr>
 </table>
 
+3.0
+---
+
+:heavy_exclamation_mark: **Latest unstable version**
+
+- Logging implemented (+ log file and the `--verbose` option for verbose
+logging)
+- `-v` is now equivalent to `--verbose` instead of `--version`
+- Added the `-c` & `--check` options to test `REVEAL_PATH`
+- Added the `--lib` option to let the user choose what to copy from
+`REVEAL_PATH/lib`
+- Fixed various things (see the commits for more details)
+
 2.1
 ---
 
-:heavy_check_mark: **Latest version**
+:heavy_check_mark: **Latest stable version**
 
 - Minor fix
 - Add support for themes and plugins that are presented as hidden files
