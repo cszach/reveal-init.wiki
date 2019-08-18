@@ -8,10 +8,11 @@ Jump to version
     </tr>
     <tr>
         <td align="center"><b>Latest unstable</b></td>
-        <td align="center"><a href="#30-alpha"><b>3.0-alpha</b></a></td>
+        <td align="center"><a href="#30-beta"><b>3.0-beta</b></a></td>
     </tr>
     <tr>
         <td align="center"><b>3.x</b></td>
+        <td align="center"><a href="#30-beta">3.0-beta</a></td>
         <td align="center"><a href="#30-alpha">3.0-alpha</a></td>
     </tr>
     <tr>
@@ -31,10 +32,20 @@ Jump to version
     </tr>
 </table>
 
-3.0 Alpha
----------
+3.0 Beta
+--------
 
 :heavy_exclamation_mark: **Latest unstable version**
+
+- Added the `--ls-themes` and `--ls-plugins` options
+- Updated help information
+- Updated log messages (now print "`$REVEAL_PATH`" instead of the actual
+`REVEAL_PATH` for reduced log messages' length)
+- Fixed various things (notably the plugin import bug, see the commits for more
+details)
+
+3.0 Alpha
+---------
 
 - Logging implemented (+ log file and the `--verbose` option for verbose
 logging)
