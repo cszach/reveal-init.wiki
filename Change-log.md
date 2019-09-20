@@ -8,10 +8,11 @@ Jump to version
     </tr>
     <tr>
         <td align="center"><b>Latest unstable</b></td>
-        <td align="center"><a href="#30-beta"><b>3.0-beta</b></a></td>
+        <td align="center"><a href="#30-release-candidate"><b>3.0-rc</b></a></td>
     </tr>
     <tr>
         <td align="center"><b>3.x</b></td>
+        <td align="center"><a href="#30-release-candidate">3.0-rc</a></td>
         <td align="center"><a href="#30-beta">3.0-beta</a></td>
         <td align="center"><a href="#30-alpha">3.0-alpha</a></td>
     </tr>
@@ -32,10 +33,24 @@ Jump to version
     </tr>
 </table>
 
-3.0 Beta
---------
+3.0 Release Candidate
+---------------------
 
 :heavy_exclamation_mark: **Latest unstable version**
+
+- Added the `--delete-log` option to delete log files in `/tmp`
+- `--ls-themes` & `--ls-plugins` can now be used with the `-d`/`-D` option
+- Added some aliases to existing options
+- Re-implemented how reveal-init imports plugins, themes and `lib` files: Files
+with space characters in their names can now be imported with no problem and
+arguments can be overridden
+- Importing `lib` files: reveal-init now preserves the directory structure in
+`lib` (e.g. import `$REVEAL_PATH/lib/css/zenburn.css` -> `css/` is created and
+`zenburn.css` is moved into `lib/css/` instead of `lib/`)
+- Reformatted code
+
+3.0 Beta
+--------
 
 - Added the `--ls-themes` and `--ls-plugins` options
 - Updated help information
