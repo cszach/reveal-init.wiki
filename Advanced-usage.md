@@ -293,13 +293,12 @@ are possible with `reveal-init` by reading [_Tricks_](Tricks).
 What's next?
 ------------
 
-- [All `reveal-init` options summarized in a table][ll1]
+- [All `reveal-init` options summarized in a table][Table-of-Options]
 - Seeing errors? Know how to solve them by reading
 [_Errors & warnings_](Errors-&-warnings)
 - Learn some [tricks](Tricks) to be even more productive in the terminal
 - `reveal-init` is in the Public Domain. Learn how to be more ethical as a
 software developer by reading
-[_License & Supporting the Public Domain_][ll2]
+[_License & Supporting the Public Domain_][ll1]
 
-[ll1]: https://github.com/NOVAglow/reveal-init/wiki/Summary-Table:-Options
-[ll2]: License-&-Supporting-the-Public-Domain
+[ll1]: License-&-Supporting-the-Public-Domain

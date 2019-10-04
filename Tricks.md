@@ -79,3 +79,5 @@ reveal-init --header "The Psychology<br /><span style=\"font-size: 0.7em\">of</s
 |:---:|:---:|
 
 Remember to escape characters when necessary.
+
+<!-- Using --ls-themes and --ls-plugins on a slide project dir (to see its theme and plugins) -->

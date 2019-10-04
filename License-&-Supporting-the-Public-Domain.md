@@ -12,7 +12,7 @@ Table of Content
 License
 -------
 
-[l-rme]: https://github.com/NOVAglow/reveal-init#page_with_curl-license
+[l-rme]: https://github.com/you-create/reveal-init#page_with_curl-license
 
 > **TL;DR** `reveal-init` belongs to the Public Domain and you are free to use
 > it for any purpose without any condition.

@@ -100,7 +100,7 @@ running on your computer.
 Downloading `reveal-init`
 -------------------------
 
-[reveal-init-latest]: https://github.com/NOVAglow/reveal-init/releases/latest
+[reveal-init-latest]: https://github.com/you-create/reveal-init/releases/latest
 
 1. Visit [this page][reveal-init-latest]
 2. Click on "reveal-init" (under the "Assets" tab) to download the
@@ -350,7 +350,7 @@ Normally, the first slide in a slide deck contains a big header that suggests
 the topic you are going to talk about. For example, if a presenter starts off
 the slide deck with a slide that looks like this
 
-![](https://raw.githubusercontent.com/NOVAglow/reveal-init/master/img/03.png)
+![](https://raw.githubusercontent.com/you-create/reveal-init/master/img/03.png)
 
 ...then the audiences know that the presenter is going to talk about using Serif
 fonts in websites. To achieve a big header like that in the first slide, use the

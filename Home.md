@@ -1,9 +1,8 @@
 <h1 align="center">Welcome to the <code>reveal-init</code> wiki!</h1>
 
-`reveal-init` is a small yet helpful command line program written in Shell that
-helps you start a new Reveal.js presentation project. The motivation for using
-it is pretty clear: To get the same work done in a less amount of time i.e. to
-be more productive.
+`reveal-init` is a small yet helpful command line program written in Bash that
+helps you start a new Reveal.js presentation project. Just run `reveal-init` and
+start working on your slides right away.
 
 > In case you don't know what Reveal.js is: It is an awesome HTML framework for
 building presentations with web technologies. Check it out
