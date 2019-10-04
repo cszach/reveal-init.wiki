@@ -18,7 +18,7 @@ Table of Content
 5. [Empty slides](#empty-slides)
     - [Example situation](#example-situation)
 6. [Temporary `REVEAL_PATH`](#temporary-reveal_path)
-7. [Importing all themes](#importing-all-themes
+7. [Importing all themes](#importing-all-themes)
 8. [Conclusion](#conclusion)
 9. [What's next?](#whats-next)
 
