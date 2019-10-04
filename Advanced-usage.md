@@ -298,6 +298,6 @@ What's next?
 [_Errors & warnings_](Errors-&-warnings)
 - Learn some [tricks](Tricks) to be even more productive in the terminal
 - `reveal-init` is in the Public Domain. Learn how to be more ethical as a
-software developer by reading [Supporting the Public Domain_][ll1]
+software developer by reading [_Supporting the Public Domain_][ll1]
 
 [ll1]: Supporting-the-Public-Domain
