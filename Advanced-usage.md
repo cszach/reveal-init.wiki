@@ -18,12 +18,9 @@ Table of Content
 5. [Empty slides](#empty-slides)
     - [Example situation](#example-situation)
 6. [Temporary `REVEAL_PATH`](#temporary-reveal_path)
-7. [Importing all themes](#importing-all-themes)
-8. [Generic options](#generic-options)
-    1. [Viewing help with `-h`](#viewing-help-with--h)
-    2. [`-v`](#-v)
-9. [Conclusion](#conclusion)
-10. [What's next?](#whats-next)
+7. [Importing all themes](#importing-all-themes
+8. [Conclusion](#conclusion)
+9. [What's next?](#whats-next)
 
 Before you start
 ----------------
@@ -248,37 +245,6 @@ reveal-init -f all deck-03
 > **Note**: Importing a theme means copying the theme's CSS file and its SCSS
 source.
 
-Generic options
----------------
-
-Like most command line applications, `reveal-init` has generic options.
-
-### Viewing help with `-h`
-
-Help information is included within the `reveal-init` program itself and is
-accessible by using the `-h` option.
-
-```shell
-reveal-init -h
-```
-
-Equivalent options are `--help` and `?`. The option to view help information
-must be given as the _first_ argument to `reveal-init`. All arguments that come
-after it are ignored.
-
-### `-v`
-
-To view what version of `reveal-init` you are using, invoke `-v`:
-
-```shell
-reveal-init -v
-```
-
-The option also has a longer equivalent option: `--version`. Like `-h` and its
-equivalent options, the option to view the program's version must be given as
-the _first_ argument to the program and all arguments that follow after are
-ignored.
-
 Conclusion
 ----------
 
@@ -293,7 +259,7 @@ are possible with `reveal-init` by reading [_Tricks_](Tricks).
 What's next?
 ------------
 
-- [All `reveal-init` options summarized in a table][Table-of-Options]
+- [All `reveal-init` options summarized in a table](Table-of-Options)
 - Seeing errors? Know how to solve them by reading
 [_Errors & warnings_](Errors-&-warnings)
 - Learn some [tricks](Tricks) to be even more productive in the terminal
