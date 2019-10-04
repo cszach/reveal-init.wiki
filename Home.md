@@ -24,7 +24,7 @@ new one is released.
 I'm new to `reveal-init`, where do I learn how to use it?
 ---------------------------------------------------------
 
-- If you are looking for something beginner-friendly and step-by-step guide, see
+- If you are looking for something beginner-friendly and step-by-step, see
 [Getting Started](Getting-Started) and then [Advanced usage](Advanced-usage).
 - If you are looking for a complete, in-depth yet not too technical guide, see
 the [Manual](Manual).
