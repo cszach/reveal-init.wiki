@@ -1,4 +1,5 @@
-### What and Why the Public Domain?
+What and Why the Public Domain?
+-------------------------------
 
 The Public Domain refers to all creative works (photographs, paintings,
 software, audio recordings,...) that are not protected by copyright i.e.
@@ -58,7 +59,8 @@ license for something to work with a Public Domain software
     a public-domain-like license
 </p>
 
-### How to dedicate your next software to the Public Domain
+How to dedicate your next software to the Public Domain
+-------------------------------------------------------
 
 The simplest thing that you can do to give your software away to the public is
 by writing a short text declaration. Something as simple as this one satisfies:
