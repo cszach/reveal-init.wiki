@@ -38,6 +38,6 @@ Menu
 
 ### Manual
 
-1. [Summary Table: Options](https://github.com/NOVAglow/reveal-init/wiki/Summary-Table:-Options)
+1. [Table of Options](Table-of-Options)
 2. [Errors & warnings](Errors-&-warnings)
 3. [For Windows users](For-Windows-users)
