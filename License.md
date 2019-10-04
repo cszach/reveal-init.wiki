@@ -17,7 +17,7 @@ so:
 
 > I, the copyright holder of this work, grant you the right to use this work for
 > any purpose without any condition, unless there exist conditions required by
-> law.
+> law. The software does not come with any warranty or liability.
 
 The above statement is the _**written permission**_ from the author and may be
 referred to as the "prior written permission" or any phrase that conveys the
