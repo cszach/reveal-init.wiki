@@ -2,7 +2,7 @@
 
 `reveal-init` is a small yet helpful command line program written in Bash that
 helps you start a new Reveal.js presentation project. Just run `reveal-init` and
-start working on your slides right away.
+start working on your slides right away!
 
 > In case you don't know what Reveal.js is: It is an awesome HTML framework for
 building presentations with web technologies. Check it out
@@ -21,22 +21,33 @@ release), but may be false for older versions of `reveal-init`. It is highly
 recommended to update to the latest stable version of `reveal-init` whenever a
 new one is released.
 
+I'm new to `reveal-init`, where do I learn how to use it?
+---------------------------------------------------------
+
+If you are looking for something beginner-friendly and step-by-step guide see
+[Getting Started](Getting-Started) and then [Advanced usage](Advanced-usage).
+If you are looking for a complete, in-depth yet not too technical guide, see the
+[Manual](Manual).
+
 Menu
 ----
+
+### Learn
+
+1. Tutorial
+    1. [Getting Started](Getting-Started)
+    2. [Advanced usage](Advanced-usage)
+2. [Tricks](Tricks)
+3. [Manual](Manual)
+4. [For Windows users](For-Windows-users)
+
+### Reference
+
+1. [Table of Options](Table-of-Options)
+2. [Errors & warnings](Errors-&-warnings)
 
 ### Program
 
 1. [Change log](Change-log)
-2. [License & Supporting the Public Domain](License-&-Supporting-the-Public-Domain)
-
-### Tutorials
-
-1. [Getting Started](Getting-Started)
-2. [Advanced usage](Advanced-usage)
-3. [Tricks](Tricks)
-
-### Manual
-
-1. [Table of Options](Table-of-Options)
-2. [Errors & warnings](Errors-&-warnings)
-3. [For Windows users](For-Windows-users)
+2. [License](License)
+3. [Supporting the Public Domain](Supporting-the-Public-Domain)
