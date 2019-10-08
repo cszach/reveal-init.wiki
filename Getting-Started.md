@@ -1,7 +1,7 @@
 <h1 align="center">Welcome!</h1>
 
-Glad that you are here. If you still don't get what `reveal-init` is about or
-you are not sure how to use it, then you have come to the right place. This
+I'm glad that you are here. If you still don't get what `reveal-init` is about
+or you are not sure how to use it, then you have come to the right place. This
 page will guide you through `reveal-init`'s most common usages in an
 understandable language.
 
@@ -84,6 +84,8 @@ the user's computer
 2. Make a new folder which serves as a presentation project folder
 3. Put the collected files in the new folder
 
+**In short, `reveal-init` starts a new Reveal.js presentation project for you.**
+
 The benefits?
 
 - It saves your time (i.e. makes you more productive)
@@ -128,36 +130,17 @@ properties:
 
 ### Getting a Shell installed
 
-> **TL;DR**: `reveal-init` is written in `sh` & it appears to work with `sh` and
-`bash`, so make sure either `sh` or `bash` is installed on your computer.
+> **TL;DR**: `reveal-init` is written in `bash` so make sure you have `bash`
+installed.
 
-`reveal-init` is a Shell script. Just like other computer programs, a Shell
-script contains would-be computer instructions. The instructions inside a
-Shell script aren't directly read by the computer's CPU; instead, a program
-called a "Shell" reads the instructions inside the script and gives the CPU
-corresponding instructions in a language that the CPU understands.
+`reveal-init` is a program written in Bash, a Shell made for UNIX-like operating
+systems. Make sure you have Bash installed on your computer in order to run
+`reveal-init` with Bash. Most GNU/Linux distributions and the latest macOS
+releases have Bash installed by default. Just search for and open a terminal
+window.
 
-What does that mean? That means you must have a "Shell" installed on your
-computer before using `reveal-init`. Some commonly-used Shell programs are:
-
-- **`sh`**: The original & standardized Shell
-- **`bash`**: A better `sh`
-- **`zsh`**: A supposedly better `bash`
-
-Different Shell programs interpret instructions in different ways. Because
-`sh` is standardized, it was chosen to be the language that `reveal-init`
-would be written in. That means `reveal-init` will definitely work with `sh`.
-In addition, it also appears to work with `bash`. Other Shell programs remain
-untested with `reveal-init`.
-
-Shell programs are intended for UNIX & UNIX-like operating systems. That
-means of the three major operating system families being used today, macOS
-and Linux have the bet of running `reveal-init`, because at least 1 Shell
-program (usually `sh` or `bash`) is already installed on any computer
-running those operating systems. Windows users, however, have to install a
-third-party tool in order to use `reveal-init`, while waiting for a, I don't
-know, PowerShell port of `reveal-init`? Windows users, please consult the
-Web on what to install in order to be able to run a Shell script.
+> If you don't know what terminal is or how command line programs work, you
+might want to consult the Internet. This wiki page tries to be short. :+1:
 
 ### Cloning the Reveal.js repository
 
@@ -255,6 +238,9 @@ throughout the tutorial.
 mkdir ~/Slides
 ```
 
+In addition, we assume that the path of the Reveal.js clone is
+`/home/octo/Forks/reveal.js`.
+
 2. Move to the new directory using `cd`:
 
 ```shell
@@ -273,8 +259,7 @@ Assuming you've configured everything correctly, you should see the following
 messages printed by `reveal-init`:
 
 ```
-Checking $REVEAL_PATH...
-Done checking.
+REVEAL_PATH: /home/octo/Forks/reveal.js
 Generated a new slide deck at barebone.
 ```
 
@@ -347,12 +332,12 @@ deck is visually pretty much empty, so let's add a header to it.
 ### Adding the biggest header
 
 Normally, the first slide in a slide deck contains a big header that suggests
-the topic you are going to talk about. For example, if a presenter starts off
-the slide deck with a slide that looks like this
+the topic that the presenter is going to talk about. For example, if a presenter
+starts off the slide deck with a slide that looks like this
 
 ![](https://raw.githubusercontent.com/you-create/reveal-init/master/img/03.png)
 
-...then the audiences know that the presenter is going to talk about using Serif
+...then the audience knows that the presenter is going to talk about using Serif
 fonts in websites. To achieve a big header like that in the first slide, use the
 `--header` option. The argument that comes after `--header` must be the text
 content of the header. This is an example:
@@ -392,7 +377,7 @@ later, `--plugins` to avoid the cringe).
 
 Here's how to use the `--plugin` option:
 1. First, include `--plugin` as one of the arguments
-2. List the plugins you want to use by specify their names as arguments after
+2. List the plugins you want to use by specifying their names as arguments after
 the `--plugin` argument
 3. End the list with a dash ("`-`")
 
@@ -475,4 +460,4 @@ What's next?
 - Learn some [tricks](Tricks) to be even more productive in the terminal
 - `reveal-init` is in the Public Domain. Learn how to be more ethical as a
 software developer by reading
-[_License & Supporting the Public Domain_](License-&-Supporting-the-Public-Domain)
+[_Supporting the Public Domain_](Supporting-the-Public-Domain)
