@@ -26,8 +26,12 @@ I'm new to `reveal-init`, where do I learn how to use it?
 
 - If you are looking for something beginner-friendly and step-by-step, see
 [Getting Started](Getting-Started) and then [Advanced usage](Advanced-usage).
+These tutorials assume little background in computers, especially using command
+line programs.
 - If you are looking for a complete, in-depth yet not-too-technical guide, see
 the [Manual](Manual).
+- The Quickstart, intended for people who've used various command line programs,
+is coming soon.
 
 Menu
 ----
