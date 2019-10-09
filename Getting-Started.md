@@ -311,8 +311,15 @@ Denote the value you pass to `-f` (that is, the argument that comes after `-f`)
 as THEME. `reveal-init` will then copy the theme by copying its CSS file at
 `$REVEAL_PATH/css/theme/THEME.css`. Because the League theme's CSS file is named
 `league.css` in the Reveal.js repository, you must specify its name as
-"`league`" and **not** "`League`" or anything else. To see valid `-f` inputs,
-run:
+"`league`" and **not** "`League`" or anything else.
+
+To see valid `-f` inputs, run:
+
+```shell
+reveal-init --ls-themes  # works only for reveal-init version 3.0 beta and later
+```
+
+or, for `reveal-init` version 3.0 alpha and earlier:
 
 ```shell
 find $REVEAL_PATH/css/theme -type f -name "*.css" -exec basename -s .css {} ';'
@@ -388,8 +395,15 @@ the `--plugin` argument
 Denote each argument in the list that comes after the `--plugin` argument as
 PLUGIN. `reveal-init` will then copy each plugin by copying its directory at
 `$REVEAL_PATH/plugin/PLUGIN`. Capitalization _DOES_ matter (e.g. "`coke`" and
-"`Coke`" are interpreted as 2 **_different_** plugins). To see valid inputs to
-give as plugins' names, run:
+"`Coke`" are interpreted as 2 **_different_** plugins).
+
+To see valid inputs to give as plugins' names, run:
+
+```shell
+reveal-init --ls-plugins  # works only for reveal-init version 3.0 beta and later
+```
+
+or, for `reveal-init` version 3.0 alpha and earlier:
 
 ```shell
 find $REVEAL_PATH/plugin -maxdepth 1 -type d -not -name "plugin" -exec basename {} ';'
