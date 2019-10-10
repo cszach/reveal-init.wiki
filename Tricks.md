@@ -15,7 +15,7 @@ If you frequently invoke the same arguments over and over with `reveal-init`,
 you can make use of `alias`.
 
 ```shell
-alias rinit="reveal-init --git --title \"My presentation\" --plugins zoom-js - --short-tab"
+alias rinit="reveal-init --git --title 'My presentation' --plugins zoom-js - --short-tab"
 ```
 
 You can then use your defined `alias` like this:
@@ -24,9 +24,9 @@ You can then use your defined `alias` like this:
 rinit new_slides
 ```
 
-Because `reveal-init` is pretty flexible, you can pretty much address the
-behaviors of the options invoked in the `alias`. For example, if you need to use
-more plugins:
+Because `reveal-init` is very flexible, you can address the behaviors of the
+options invoked in the `alias`. For example, if you need to use different
+plugins:
 
 ```shell
 rinit --plugins notes notes-server - new_slides
@@ -44,6 +44,18 @@ rinit --long-tab new_slides
 ```shell
 rinit --title "Tweaking Reveal.js" new_slides
 ```
+
+The reason why those are possible is due to the way `reveal-init` reads command
+line arguments. `reveal-init` allows you to specify an option more than once.
+The later instances of an option _**override**_ the former ones. For example:
+
+```shell
+reveal-init -t "My presentation" -t "Tweaking Reveal.js" my_slides
+```
+
+Running the above command will result in a presentation with the title "Tweaking Reveal.js" (not "My presentation"). The input for the `-t` option on the right
+will override the one on the left. This is also true with other options, such as
+`--theme`, `--plugins`, or `--lib`.
 
 `<h1>`'s inner HTML
 -------------------
