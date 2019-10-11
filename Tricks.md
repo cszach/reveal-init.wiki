@@ -7,6 +7,9 @@ Table of Content
 
 1. [Using `alias`](#using-alias)
 2. [`<h1>`'s inner HTML](#h1s-inner-html)
+3. [Listing themes and plugins in a Reveal.js project][ll1]
+
+[ll1]: #listing-themes-and-plugins-in-a-revealjs-project
 
 Using `alias`
 -------------
@@ -92,4 +95,61 @@ reveal-init --header "The Psychology<br /><span style=\"font-size: 0.7em\">of</s
 
 Remember to escape characters when necessary.
 
-<!-- Using --ls-themes and --ls-plugins on a slide project dir (to see its theme and plugins) -->
+Listing themes and plugins in a Reveal.js project
+-------------------------------------------------
+
+`--ls-themes` and `--ls-plugins` are intended to list themes and plugins in a
+`REVEAL_PATH`, respectively. But you can also utilize these options to quickly
+find out what themes and plugins are used inside a Reveal.js presentation
+project. Just use `-d` to specify the presentation project.
+
+```shell
+reveal-init --theme black deck-01
+reveal-init --plugins markdown print-pdf - deck-02
+reveal-init --theme all --plugins zoom-js menu chart - deck-03
+reveal-init barebone
+```
+
+```shell
+reveal-init -d deck-01 --ls-themes
+```
+
+```
+black
+```
+
+```shell
+reveal-init -d deck-02 --ls-plugins
+```
+
+```
+markdown
+print-pdf
+```
+
+```shell
+reveal-init -d deck-03 --ls-themes
+```
+
+```
+blood
+simple
+night
+solarized
+league
+moon
+white
+sky
+black
+beige
+serif
+```
+
+```shell
+reveal-init -d barebone --ls-plugins
+```
+
+```
+/usr/bin/find: ‘/home/octo/Slides/barebone/plugin’: No such file or directory
+FATAL   It seems that REVEAL_PATH is invalid
+```
